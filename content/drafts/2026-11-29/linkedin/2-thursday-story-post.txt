@@ -1,0 +1,9 @@
+I read landscapes the way an architect reads a building: where the load-bearing walls are, which beams are overloaded, and what breaks when one component changes.
+
+Bloomberg’s report that SAP is preparing at least 10,000 job cuts for an AI-driven restructure feels like removing a set of internal load-bearing walls. When product and engineering capacity shrinks, the visible effect isn’t just fewer roadmaps meetings — it’s a change in the kinds of projects that succeed. Cloud-standard customers benefit; heavily customised estates do not.
+
+Practical takeaway: treat this as a vendor-dependency assessment. If your SAP estate still leans on bespoke extensions, make a clear plan now: inventory custom code, quantify business value, and categorise work that can be migrated to cloud-native offerings versus what must remain bespoke. Prioritise building internal platform skills to operate AI features rather than assuming a single vendor will fill the gap.
+
+Read the full Take in this week’s newsletter for the winners, losers and a short watchlist.
+
+This week's full Take is in the newsletter: https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7527322632673988608

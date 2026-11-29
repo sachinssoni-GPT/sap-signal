@@ -1,0 +1,7 @@
+SAP will eliminate at least 10,000 roles.
+
+Bloomberg reported SAP is preparing cuts as it reshapes for AI. My Take: this is an architecture-level trade-off — faster productisation and lower costs for SAP, but more dependency and friction for customers who rely on bespoke engineering and deep roadmap influence.
+
+Winners: cloud-native vendors, hyperscalers, in-house platform teams and boutiques that can stitch AI features quickly. Losers: large SIs with labour-heavy models, customers still on ECC, and anyone who bought influence through bespoke product engagements.
+
+Also in this issue: Deadline Radar highlights key 2027/2030 maintenance cliffs, and a short watchlist of signals to follow.

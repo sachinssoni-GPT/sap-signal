@@ -1,0 +1,156 @@
+{
+  "candidate_id": "E2",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "SAP is preparing a plan to eliminate at least 10,000 positions as the German firm reshapes its software business for the artificial intelligence era, Bloomberg reported on Thursday, citing people familiar with the matter.",
+      "central": true,
+      "claim_type": "intelligence_or_attribution"
+    },
+    {
+      "id": "C2",
+      "text": "\"The business environment in which we operate is changing rapidly through AI, and we are continuously reviewing how our organization and workforce need to evolve to remain successful,\" SAP said in a statement to CNBC.",
+      "central": false,
+      "claim_type": "official_statement"
+    },
+    {
+      "id": "C3",
+      "text": "\"As part of this ongoing transformation, roles and functions will naturally change over time. Beyond this, no decisions have been made regarding any further measures. We do not comment on speculation.\"",
+      "central": false,
+      "claim_type": "official_statement"
+    },
+    {
+      "id": "C4",
+      "text": "The company did not provide any further details on potential job cuts.",
+      "central": false,
+      "claim_type": "official_statement"
+    },
+    {
+      "id": "C5",
+      "text": "Bloomberg reported that all departments had been asked to identify potential cuts, with product, engineering and sales in particular focus.",
+      "central": false,
+      "claim_type": "intelligence_or_attribution"
+    },
+    {
+      "id": "C6",
+      "text": "SAP employs more than 110,000 people worldwide.",
+      "central": false,
+      "claim_type": "market_or_impact"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "C1",
+      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "quote": "SAP is preparing a plan to eliminate at least 10,000 positions as the German firm reshapes its software business for the artificial intelligence era, Bloomberg reported on Thursday, citing people familiar with the matter.",
+      "origin": "CNBC (reporting Bloomberg)",
+      "stance": "supports",
+      "source_tier": "tier1_press",
+      "source_perspective": "financial_press",
+      "resolved_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "retrieved_at": "2026-11-29T09:16:36+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C2",
+      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "quote": "\"The business environment in which we operate is changing rapidly through AI, and we are continuously reviewing how our organization and workforce need to evolve to remain successful,\"",
+      "origin": "SAP statement quoted by CNBC",
+      "stance": "supports",
+      "source_tier": "tier1_press",
+      "source_perspective": "financial_press",
+      "resolved_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "retrieved_at": "2026-11-29T09:16:36+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C3",
+      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "quote": "\"As part of this ongoing transformation, roles and functions will naturally change over time. Beyond this, no decisions have been made regarding any further measures. We do not comment on speculation.\"",
+      "origin": "SAP statement quoted by CNBC",
+      "stance": "supports",
+      "source_tier": "tier1_press",
+      "source_perspective": "financial_press",
+      "resolved_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "retrieved_at": "2026-11-29T09:16:36+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C4",
+      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "quote": "The company did not provide any further details on potential job cuts.",
+      "origin": "CNBC",
+      "stance": "supports",
+      "source_tier": "tier1_press",
+      "source_perspective": "financial_press",
+      "resolved_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "retrieved_at": "2026-11-29T09:16:36+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C5",
+      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "quote": "Bloomberg reported that all departments had been asked to identify potential cuts, with product, engineering and sales in particular focus.",
+      "origin": "CNBC (reporting Bloomberg)",
+      "stance": "supports",
+      "source_tier": "tier1_press",
+      "source_perspective": "financial_press",
+      "resolved_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "retrieved_at": "2026-11-29T09:16:36+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C6",
+      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "quote": "SAP employs more than 110,000 people worldwide.",
+      "origin": "CNBC",
+      "stance": "supports",
+      "source_tier": "tier1_press",
+      "source_perspective": "financial_press",
+      "resolved_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "retrieved_at": "2026-11-29T09:16:36+00:00",
+      "quote_verified": true
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "verdict": "supported",
+      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "supported",
+      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "supported",
+      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "supported",
+      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "supported",
+      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+    },
+    {
+      "claim_id": "C6",
+      "verdict": "supported",
+      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+    }
+  ],
+  "summary": "combined ledger",
+  "narrative_assessment": {
+    "source_perspectives": [],
+    "official_positions": [],
+    "competing_interpretations": [],
+    "independently_verified_facts": [],
+    "disputed_claims": [],
+    "propaganda_or_messaging_indicators": []
+  }
+}

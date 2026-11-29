@@ -1,0 +1,133 @@
+{
+  "candidate_id": "E2",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "SAP plans to eliminate at least 10,000 positions as it reshapes for AI.",
+      "central": true,
+      "claim_type": "general"
+    },
+    {
+      "id": "C2",
+      "text": "SAP framed the cuts as a response to rapid change driven by AI.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C3",
+      "text": "SAP's global headcount is over 110,000 employees.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C4",
+      "text": "All departments were asked to identify potential cuts; product, engineering and sales highlighted.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C5",
+      "text": "SAP reported a cybersecurity incident but said no customer business data was accessed.",
+      "central": false,
+      "claim_type": "general"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "C1",
+      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "quote": "SAP is preparing a plan to eliminate at least 10,000 positions as the German firm reshapes its software business for the artificial intelligence era, Bloomberg reported on Thursday, citing people familiar with the matter.",
+      "origin": "cnbc.com",
+      "stance": "supports",
+      "source_tier": "tier1_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "retrieved_at": "2026-11-29T09:16:47+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C2",
+      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "quote": "\"The business environment in which we operate is changing rapidly through AI, and we are continuously reviewing how our organization and workforce need to evolve to remain successful,\" SAP said in a statement to CNBC.",
+      "origin": "cnbc.com",
+      "stance": "supports",
+      "source_tier": "tier1_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "retrieved_at": "2026-11-29T09:16:47+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C3",
+      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "quote": "SAP employs more than 110,000 people worldwide.",
+      "origin": "cnbc.com",
+      "stance": "supports",
+      "source_tier": "tier1_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "retrieved_at": "2026-11-29T09:16:47+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C4",
+      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "quote": "Bloomberg reported that all departments had been asked to identify potential cuts, with product, engineering and sales in particular focus.",
+      "origin": "cnbc.com",
+      "stance": "supports",
+      "source_tier": "tier1_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "retrieved_at": "2026-11-29T09:16:47+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C5",
+      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "quote": "The report came as the company flagged a cybersecurity attack, but said it had found \"no evidence of unauthorized access to customer business data.\"",
+      "origin": "cnbc.com",
+      "stance": "supports",
+      "source_tier": "tier1_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "retrieved_at": "2026-11-29T09:16:47+00:00",
+      "quote_verified": true
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    }
+  ],
+  "summary": "Read at cnbc.com; 5 claim(s) matched verbatim.",
+  "narrative_assessment": {
+    "source_perspectives": [],
+    "official_positions": [],
+    "competing_interpretations": [],
+    "independently_verified_facts": [],
+    "disputed_claims": [],
+    "propaganda_or_messaging_indicators": []
+  }
+}
