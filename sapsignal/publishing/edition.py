@@ -84,10 +84,30 @@ def build_edition(*, edition_date: str, run_id: str, ordered_ids: list[str], edi
                 for d in cand.outlet_names if d not in read][:4]
         tiers = {classify(r.url) for r in srcs} | {classify("https://" + d) for d in cand.outlet_names}
         vendor_only = bool(tiers) and tiers <= {SourceTier.VENDOR, SourceTier.UNKNOWN, SourceTier.AGGREGATOR}
+        # Final authenticity gate: a story reaches readers only if at least one claim was matched word for
+        # word on a page we read, and either a recognised outlet or two independent outlets stand behind it.
+        checked = len({e.claim_id for e in report.evidence if e.quote_verified and e.stance == "supports"})
+        outlets = {registrable_domain(r.url) for r in srcs} | set(cand.outlet_names)
+        recognised = any(t not in (SourceTier.VENDOR, SourceTier.UNKNOWN, SourceTier.AGGREGATOR,
+                                   SourceTier.EXCLUDED) for t in tiers)
+        problem = ("no claim matched its source page" if not srcs or not checked else
+                   "" if recognised or len(outlets) >= 2 else "a single unrecognised source")
+        if problem:
+            if cid == ordered_ids[0]:
+                warnings.insert(0, f"BLOCKING: authenticity: the lead story {cid} has {problem}")
+            else:
+                warnings.append(f"authenticity: {cid} dropped ({problem}): {brief.headline[:80]}")
+                continue
+        read_from = ", ".join(dict.fromkeys(r.origin for r in srcs[:2]))
+        how = (f"read from {read_from}; {checked} claim{'s' if checked != 1 else ''} matched word for word"
+               + (f"; also carried by {len(outlets) - len({registrable_domain(r.url) for r in srcs})} other outlet(s)"
+                  if len(outlets) > len(srcs) else "")
+               + ("; vendor source only" if vendor_only else ""))
         stories.append(EditionStory(
-            rank=rank, candidate_id=cid, headline=brief.headline, summary=brief.summary,
+            rank=len(stories) + 1, candidate_id=cid, headline=brief.headline, summary=brief.summary,
             why_it_matters=brief.why_it_matters, confidence=confidence.get(cid, "developing"),
             score=totals.get(cid, 0.0), sources=srcs, section=cand.section, also_reported=also,
+            checked_claims=checked, authenticity=how,
             vendor_only=vendor_only))
     lead = stories[0]
     if take is not None:
@@ -188,7 +208,9 @@ def render_issue_md(ed: Edition, take_report: VerificationReport | None) -> str:
             link = " · ".join(f"[{o}]({u})" for o, u in links[:2])
             lines.append(f"{i}. {text}" + (f" ({link})" if link else ""))
         lines.append("")
-    foot = f"*{name}* is curated and signed off by {author}. Public sources only."
+    credit = (get_config().get("publication", {}) or {}).get(
+        "credit", "Designed by {author} · Curated with AI · Every story checked against its sources")
+    foot = f"*{name}* · " + credit.format(author=author)
     disclaimer = (get_config().get("publication", {}) or {}).get(
         "disclaimer", "Views expressed are my own and do not represent my employer.")
     lines += ["---", "", foot] + (["", f"*{disclaimer}*"] if disclaimer else [])

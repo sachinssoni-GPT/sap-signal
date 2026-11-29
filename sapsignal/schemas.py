@@ -213,6 +213,8 @@ class EditionStory(BaseModel):
     section: str = ""
     vendor_only: bool = Field(False, description="Only interested parties (vendors) carry it: labelled for readers")
     also_reported: list[SourceRef] = Field(default_factory=list)
+    checked_claims: int = Field(0, description="Claims whose exact quote was found on the source page")
+    authenticity: str = Field("", description="One line: how this story was checked (set by code)")
 
 
 class Brief(BaseModel):

@@ -59,7 +59,7 @@ def render_cover(ed: Edition, publication: dict, out: Path) -> Path:
     author = safe_text(publication.get("author", ""))
     if author:
         bf = _font("Inter-SemiBold.ttf", 26)
-        by = f"Curated by {author}"
+        by = (publication.get("image_credit") or "Designed by {author}").format(author=author)
         d.text((right - d.textlength(by, font=bf), 178), by, font=bf, fill=INK)
     out.parent.mkdir(parents=True, exist_ok=True)
     img.save(out, "PNG", optimize=True)

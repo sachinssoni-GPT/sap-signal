@@ -60,7 +60,7 @@ def _frame(ed: Edition, publication: dict, page: int, total: int):
     d.text((R - d.textlength(when, font=small), 88), when, font=small, fill=MUTED)
     d.line([L, H - 128, R, H - 128], fill=RULE, width=2)
     author = safe_text(publication.get("author", ""))
-    d.text((L, H - 100), f"Curated by {author}" if author else "", font=small, fill=INK)
+    d.text((L, H - 100), (publication.get("image_credit") or "Designed by {author}").format(author=author) if author else "", font=small, fill=INK)
     pg = f"{page}/{total}"
     d.text((R - d.textlength(pg, font=small), H - 100), pg, font=small, fill=MUTED)
     return img, d

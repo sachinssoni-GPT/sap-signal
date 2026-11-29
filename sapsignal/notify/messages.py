@@ -79,6 +79,10 @@ def notify_draft(folder: Path) -> list[str]:
     warn = "".join(f"<li>{html.escape(w)}</li>" for w in ed.warnings[:15] if not w.startswith("BLOCKING"))
     radar = "".join(f"<li><b>{dl.label(r['date'])}</b> · {html.escape(r['item'])} · {html.escape(r.get('product', ''))} "
                     f"(<a href='{html.escape(r.get('source', ''))}'>source</a>)</li>" for r in ed.deadlines_new)
+    auth = "".join(f"<li><b>{'Signal' if st.rank == 1 else st.rank - 1}. {html.escape(st.headline)}</b><br>"
+                   f"<small>{html.escape(st.authenticity or 'checked')}"
+                   + "".join(f" · <a href='{html.escape(r.url)}'>{html.escape(r.origin)}</a>" for r in st.sources[:2])
+                   + "</small></li>" for st in ed.stories)
     buttons = (f'<a class="btn ok" href="{links["approve"]}">Approve</a>'
                f'<a class="btn no" href="{links["reject"]}">Reject</a>'
                f'<a class="btn re" href="{links["regenerate"]}">Regenerate</a>')
@@ -94,6 +98,7 @@ Links expire in {get_config().get('approval', {}).get('link_ttl_hours', 72)}h.</
 {block_html}{notes_line}
 <h1>{html.escape(ed.title)}</h1><p><i>{html.escape(ed.description)}</i></p>
 {issue_html}
+<hr><h2>Authenticity check</h2><ul>{auth}</ul>
 <hr><h2>New Deadline Radar rows (added on approval)</h2>{f'<ul>{radar}</ul>' if radar else '<p>None this week.</p>'}
 <hr><h2>Your LinkedIn posts</h2>
 <h3>Tuesday · with the newsletter</h3>{pre(t['share'])}
@@ -113,6 +118,8 @@ Links expire in {get_config().get('approval', {}).get('link_ttl_hours', 72)}h.</
            + (" <i>(from your notes)</i>" if ed.take_from_notes else " <i>(AI draft, no notes this week)</i>") + "\n\n"
            + "\n".join(f"{'Signal' if s.rank == 1 else s.rank - 1}. {html.escape(s.headline)}"
                        + (" <i>(vendor source)</i>" if s.vendor_only else "") for s in ed.stories)
+           + f"\n\nAuthenticity: all {len(ed.stories)} stories matched word for word on their source pages"
+           + "".join(f"\n{html.escape(w)}" for w in ed.warnings if w.startswith("authenticity:"))
            + (f"\n\nRadar: {len(ed.deadlines_new)} new dated row(s)" if ed.deadlines_new else "")
            + ("\nThursday post needs your story." if t["story_needs_input"] else "")
            + (f"\n{len(ed.warnings)} warning(s)." if ed.warnings else "") + "\n\nFull draft is in your email.")

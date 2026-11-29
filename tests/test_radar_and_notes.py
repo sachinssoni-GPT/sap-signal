@@ -208,3 +208,29 @@ def test_proofread_applies_only_small_exact_fixes(monkeypatch):
     ed, notes = qa.proofread(ed)
     assert ed.stories[0].summary == "Customers must patch now." and ed.title == "SAP patches four flaws"
     assert sum(n.startswith("QA fixed") for n in notes) == 2 and not any("not in the text" in n for n in notes)
+
+
+def test_final_authenticity_gate_and_credit_line():
+    from sapsignal.publishing.edition import build_edition, render_issue_md
+    from sapsignal.schemas import Brief, Candidate, Claim, Evidence, QualityReport, VerificationReport
+    def rep(cid, url, ok=True):
+        return VerificationReport(candidate_id=cid, claims=[Claim(id="C1", text="x")],
+                                  evidence=[Evidence(claim_id="C1", url=url, quote="q", quote_verified=ok)])
+    cands = {"E1": Candidate(id="E1", title="Lead", url="https://news.sap.com/a", outlet_names=["sap.com"]),
+             "E2": Candidate(id="E2", title="Blog only", url="https://randomblog.example/b",
+                             outlet_names=["randomblog.example"]),
+             "E3": Candidate(id="E3", title="No quote matched", url="https://www.theregister.com/c",
+                             outlet_names=["theregister.com"]),
+             "E4": Candidate(id="E4", title="Two outlets", url="https://blog-a.example/d",
+                             outlet_names=["blog-a.example", "blog-b.example"])}
+    reports = {"E1": rep("E1", "https://news.sap.com/a"), "E2": rep("E2", "https://randomblog.example/b"),
+               "E3": rep("E3", "https://www.theregister.com/c", ok=False), "E4": rep("E4", "https://blog-a.example/d")}
+    ed = build_edition(edition_date="2026-11-29", run_id="r", ordered_ids=["E1", "E2", "E3", "E4"], candidates=cands,
+                       reports=reports, totals={}, confidence={}, quality=QualityReport(verdict="pass"),
+                       briefs=[Brief(candidate_id=c, headline=cands[c].title, summary="s", why_it_matters="w")
+                               for c in cands])
+    assert [s.candidate_id for s in ed.stories] == ["E1", "E4"] and [s.rank for s in ed.stories] == [1, 2]
+    assert sum(w.startswith("authenticity:") for w in ed.warnings) == 2
+    assert "matched word for word" in ed.stories[0].authenticity
+    md = render_issue_md(ed, None)
+    assert "Designed by Sachin · Curated with AI · Every story checked against its sources" in md
