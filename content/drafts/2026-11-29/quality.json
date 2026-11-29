@@ -23,7 +23,7 @@
       "name": "word_count_in_range",
       "passed": true,
       "severity": "info",
-      "detail": "606 words (aim 400-650)"
+      "detail": "533 words (aim 400-650)"
     },
     {
       "name": "has_sections",
@@ -53,7 +53,7 @@
       "name": "title_length",
       "passed": true,
       "severity": "info",
-      "detail": "7 words"
+      "detail": "6 words"
     }
   ],
   "issues": [],

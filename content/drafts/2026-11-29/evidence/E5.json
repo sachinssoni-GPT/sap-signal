@@ -1,0 +1,110 @@
+{
+  "candidate_id": "E5",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "SAP confirmed a security incident after reports attackers used stolen employee authentication tokens to copy and alter source code on GitHub.",
+      "central": true,
+      "claim_type": "general"
+    },
+    {
+      "id": "C2",
+      "text": "SAP said its investigation has found no evidence of unauthorized access to customer business data (statement to BleepingComputer, 27 Nov 2026).",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C3",
+      "text": "SAP reportedly restricted GitHub access, suspended automated development operations and replaced signing keys as protective measures.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C4",
+      "text": "It remains unknown whether altered code reached customer releases or whether proprietary code was accessed.",
+      "central": false,
+      "claim_type": "general"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "C1",
+      "url": "https://digg.com/tech/ktp73f7p",
+      "quote": "SAP has confirmed a security incident amid reports that attackers used stolen employee authentication tokens to copy and alter source code on GitHub.",
+      "origin": "digg.com",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://digg.com/tech/ktp73f7p",
+      "retrieved_at": "2026-11-29T09:34:48+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C2",
+      "url": "https://digg.com/tech/ktp73f7p",
+      "quote": "“Based on our investigation to date, we have found no evidence of unauthorized access to customer business data,” SAP told BleepingComputer in a report published November 27, 2026.",
+      "origin": "digg.com",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://digg.com/tech/ktp73f7p",
+      "retrieved_at": "2026-11-29T09:34:48+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C3",
+      "url": "https://digg.com/tech/ktp73f7p",
+      "quote": "According to Handelsblatt’s reporting, relayed by SecurityWeek, the company restricted GitHub access, suspended automated development operations and replaced signing keys.",
+      "origin": "digg.com",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://digg.com/tech/ktp73f7p",
+      "retrieved_at": "2026-11-29T09:34:48+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C4",
+      "url": "https://digg.com/tech/ktp73f7p",
+      "quote": "SAP’s business-data statement cannot do double duty as a verdict on software integrity. Whether altered code reached customer releases remains unknown.",
+      "origin": "digg.com",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://digg.com/tech/ktp73f7p",
+      "retrieved_at": "2026-11-29T09:34:48+00:00",
+      "quote_verified": true
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    }
+  ],
+  "summary": "Read at digg.com; 4 claim(s) matched verbatim.",
+  "narrative_assessment": {
+    "source_perspectives": [],
+    "official_positions": [],
+    "competing_interpretations": [],
+    "independently_verified_facts": [],
+    "disputed_claims": [],
+    "propaganda_or_messaging_indicators": []
+  }
+}

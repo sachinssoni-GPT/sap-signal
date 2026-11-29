@@ -1,7 +1,7 @@
-SAP will eliminate at least 10,000 roles.
+Development-environment breach reshapes developer access priorities
 
-Bloomberg reported SAP is preparing cuts as it reshapes for AI. My Take: this is an architecture-level trade-off — faster productisation and lower costs for SAP, but more dependency and friction for customers who rely on bespoke engineering and deep roadmap influence.
+Three incidents this week — a development-environment breach, reported GitHub token access and a large AI-driven restructuring — change where SAP customers must focus security, governance and architecture controls. The verified facts are mixed, but the combination exposes a common failure mode: concentrated, long-lived privileges for humans and machines.
 
-Winners: cloud-native vendors, hyperscalers, in-house platform teams and boutiques that can stitch AI features quickly. Losers: large SIs with labour-heavy models, customers still on ECC, and anyone who bought influence through bespoke product engagements.
+Practical response: shorten and segment credentials, require immutable provenance and add compensating controls if you centralise pipelines. Start with your CI identities and signing keys — they’re now high-impact failure points.
 
-Also in this issue: Deadline Radar highlights key 2027/2030 maintenance cliffs, and a short watchlist of signals to follow.
+Also in this issue: Deadline Radar for 2027–2033 maintenance dates, and the full Architect’s Take on “Project Granite”.

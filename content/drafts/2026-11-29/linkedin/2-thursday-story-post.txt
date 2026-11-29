@@ -1,9 +1,9 @@
-I read landscapes the way an architect reads a building: where the load-bearing walls are, which beams are overloaded, and what breaks when one component changes.
+I read enterprise landscapes as connections: who talks to what, which component signs what, and which identity can change a build.
 
-Bloomberg’s report that SAP is preparing at least 10,000 job cuts for an AI-driven restructure feels like removing a set of internal load-bearing walls. When product and engineering capacity shrinks, the visible effect isn’t just fewer roadmaps meetings — it’s a change in the kinds of projects that succeed. Cloud-standard customers benefit; heavily customised estates do not.
+This week’s reports — a development-environment incident, alleged GitHub token access and an AI-led headcount reshuffle — made me think of a simple truth I’ve carried through two decades of SAP work: concentration of privilege amplifies systemic risk. When people are replaced by centralised automation, the number of human gatekeepers falls and the power of machine identities rises. Tokens, CI accounts and signing keys become single points whose compromise affects many customers.
 
-Practical takeaway: treat this as a vendor-dependency assessment. If your SAP estate still leans on bespoke extensions, make a clear plan now: inventory custom code, quantify business value, and categorise work that can be migrated to cloud-native offerings versus what must remain bespoke. Prioritise building internal platform skills to operate AI features rather than assuming a single vendor will fill the gap.
+Lesson: architecture isn’t just about features; it’s about failure modes. If you centralise or automate, you must add compensating controls: short-lived credentials, just-in-time elevation, multi-party approvals for pipeline changes, immutable signed artifacts and independent verification before release.
 
-Read the full Take in this week’s newsletter for the winners, losers and a short watchlist.
+One practical takeaway: start a short project to inventory every CI and developer identity that can write code or rotate keys — then apply least privilege and expiry. Read the full Take in this week’s newsletter.
 
 This week's full Take is in the newsletter: https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7527322632673988608

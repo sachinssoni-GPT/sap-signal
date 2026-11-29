@@ -1,114 +1,258 @@
 {
-  "candidate_id": "E2",
+  "candidate_id": "E3",
   "claims": [
     {
       "id": "C1",
-      "text": "SAP is preparing a plan to eliminate at least 10,000 positions as the German firm reshapes its software business for the artificial intelligence era, Bloomberg reported on Thursday, citing people familiar with the matter.",
+      "text": "SAP detected suspicious activity in its software-development environment and opened an investigation.",
       "central": true,
-      "claim_type": "intelligence_or_attribution"
+      "claim_type": "general"
     },
     {
       "id": "C2",
-      "text": "\"The business environment in which we operate is changing rapidly through AI, and we are continuously reviewing how our organization and workforce need to evolve to remain successful,\" SAP said in a statement to CNBC.",
+      "text": "DER SPIEGEL reported attackers allegedly stole SAP employees' authentication tokens and used them to copy and alter source code on GitHub.",
       "central": false,
-      "claim_type": "official_statement"
+      "claim_type": "general"
     },
     {
       "id": "C3",
-      "text": "\"As part of this ongoing transformation, roles and functions will naturally change over time. Beyond this, no decisions have been made regarding any further measures. We do not comment on speculation.\"",
+      "text": "SAP reported no indication of unauthorized access to customers' business data at the time of the cited reports.",
       "central": false,
-      "claim_type": "official_statement"
+      "claim_type": "general"
     },
     {
       "id": "C4",
-      "text": "The company did not provide any further details on potential job cuts.",
+      "text": "The incident has been reported internally under the name 'Project Granite'.",
       "central": false,
-      "claim_type": "official_statement"
+      "claim_type": "general"
     },
     {
       "id": "C5",
-      "text": "Bloomberg reported that all departments had been asked to identify potential cuts, with product, engineering and sales in particular focus.",
+      "text": "SAP has not confirmed token theft, code copying or code alteration; those details remain unverified.",
       "central": false,
-      "claim_type": "intelligence_or_attribution"
+      "claim_type": "general"
     },
     {
       "id": "C6",
-      "text": "SAP employs more than 110,000 people worldwide.",
+      "text": "SAP confirmed a security incident after reports attackers used stolen employee authentication tokens to copy and alter source code on GitHub.",
+      "central": true,
+      "claim_type": "general"
+    },
+    {
+      "id": "C7",
+      "text": "SAP said its investigation has found no evidence of unauthorized access to customer business data (statement to BleepingComputer, 27 Nov 2026).",
       "central": false,
-      "claim_type": "market_or_impact"
+      "claim_type": "general"
+    },
+    {
+      "id": "C8",
+      "text": "SAP reportedly restricted GitHub access, suspended automated development operations and replaced signing keys as protective measures.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C9",
+      "text": "It remains unknown whether altered code reached customer releases or whether proprietary code was accessed.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C10",
+      "text": "SAP is preparing to cut at least 10,000 positions to reshape for AI.",
+      "central": true,
+      "claim_type": "general"
+    },
+    {
+      "id": "C11",
+      "text": "The proposed cuts would equal at least 9% of SAP's global workforce.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C12",
+      "text": "SAP had 113,076 full-time equivalents on September 30.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C13",
+      "text": "SAP targets an AI-driven efficiency run rate of more than €2 billion by end of 2028.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C14",
+      "text": "Management reports seeing roughly 20% productivity gains in central functions using Joule.",
+      "central": false,
+      "claim_type": "general"
     }
   ],
   "evidence": [
     {
       "claim_id": "C1",
-      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-      "quote": "SAP is preparing a plan to eliminate at least 10,000 positions as the German firm reshapes its software business for the artificial intelligence era, Bloomberg reported on Thursday, citing people familiar with the matter.",
-      "origin": "CNBC (reporting Bloomberg)",
+      "url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "quote": "it detected suspicious activity in its software-development environment",
+      "origin": "shattered.io",
       "stance": "supports",
-      "source_tier": "tier1_press",
-      "source_perspective": "financial_press",
-      "resolved_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-      "retrieved_at": "2026-11-29T09:16:36+00:00",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "retrieved_at": "2026-11-29T09:34:53+00:00",
       "quote_verified": true
     },
     {
       "claim_id": "C2",
-      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-      "quote": "\"The business environment in which we operate is changing rapidly through AI, and we are continuously reviewing how our organization and workforce need to evolve to remain successful,\"",
-      "origin": "SAP statement quoted by CNBC",
+      "url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "quote": "attackers allegedly stole SAP employees’ authentication tokens and used them to copy and alter source code on GitHub",
+      "origin": "shattered.io",
       "stance": "supports",
-      "source_tier": "tier1_press",
-      "source_perspective": "financial_press",
-      "resolved_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-      "retrieved_at": "2026-11-29T09:16:36+00:00",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "retrieved_at": "2026-11-29T09:34:53+00:00",
       "quote_verified": true
     },
     {
       "claim_id": "C3",
-      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-      "quote": "\"As part of this ongoing transformation, roles and functions will naturally change over time. Beyond this, no decisions have been made regarding any further measures. We do not comment on speculation.\"",
-      "origin": "SAP statement quoted by CNBC",
+      "url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "quote": "it reported no indication of unauthorized access to customers’ business data at the time of the cited reports",
+      "origin": "shattered.io",
       "stance": "supports",
-      "source_tier": "tier1_press",
-      "source_perspective": "financial_press",
-      "resolved_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-      "retrieved_at": "2026-11-29T09:16:36+00:00",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "retrieved_at": "2026-11-29T09:34:53+00:00",
       "quote_verified": true
     },
     {
       "claim_id": "C4",
-      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-      "quote": "The company did not provide any further details on potential job cuts.",
-      "origin": "CNBC",
+      "url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "quote": "The internal name reported for the episode is Project Granite",
+      "origin": "shattered.io",
       "stance": "supports",
-      "source_tier": "tier1_press",
-      "source_perspective": "financial_press",
-      "resolved_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-      "retrieved_at": "2026-11-29T09:16:36+00:00",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "retrieved_at": "2026-11-29T09:34:53+00:00",
       "quote_verified": true
     },
     {
       "claim_id": "C5",
-      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-      "quote": "Bloomberg reported that all departments had been asked to identify potential cuts, with product, engineering and sales in particular focus.",
-      "origin": "CNBC (reporting Bloomberg)",
+      "url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "quote": "It has not confirmed the token theft, the code copying, the code alteration, the affected repositories, the attack method or any use of artificial intelligence",
+      "origin": "shattered.io",
       "stance": "supports",
-      "source_tier": "tier1_press",
-      "source_perspective": "financial_press",
-      "resolved_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-      "retrieved_at": "2026-11-29T09:16:36+00:00",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "retrieved_at": "2026-11-29T09:34:53+00:00",
       "quote_verified": true
     },
     {
       "claim_id": "C6",
-      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-      "quote": "SAP employs more than 110,000 people worldwide.",
-      "origin": "CNBC",
+      "url": "https://digg.com/tech/ktp73f7p",
+      "quote": "SAP has confirmed a security incident amid reports that attackers used stolen employee authentication tokens to copy and alter source code on GitHub.",
+      "origin": "digg.com",
       "stance": "supports",
-      "source_tier": "tier1_press",
-      "source_perspective": "financial_press",
-      "resolved_url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-      "retrieved_at": "2026-11-29T09:16:36+00:00",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://digg.com/tech/ktp73f7p",
+      "retrieved_at": "2026-11-29T09:34:48+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C7",
+      "url": "https://digg.com/tech/ktp73f7p",
+      "quote": "“Based on our investigation to date, we have found no evidence of unauthorized access to customer business data,” SAP told BleepingComputer in a report published November 27, 2026.",
+      "origin": "digg.com",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://digg.com/tech/ktp73f7p",
+      "retrieved_at": "2026-11-29T09:34:48+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C8",
+      "url": "https://digg.com/tech/ktp73f7p",
+      "quote": "According to Handelsblatt’s reporting, relayed by SecurityWeek, the company restricted GitHub access, suspended automated development operations and replaced signing keys.",
+      "origin": "digg.com",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://digg.com/tech/ktp73f7p",
+      "retrieved_at": "2026-11-29T09:34:48+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C9",
+      "url": "https://digg.com/tech/ktp73f7p",
+      "quote": "SAP’s business-data statement cannot do double duty as a verdict on software integrity. Whether altered code reached customer releases remains unknown.",
+      "origin": "digg.com",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://digg.com/tech/ktp73f7p",
+      "retrieved_at": "2026-11-29T09:34:48+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C10",
+      "url": "https://startupfortune.com/sap-reportedly-plans-at-least-10000-job-cuts-to-remake-itself-for-ai/",
+      "quote": "SAP is preparing a plan to cut at least 10,000 positions as it reshapes its software business for AI, Bloomberg reported on Thursday, November 26, citing people familiar with the matter.",
+      "origin": "startupfortune.com",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://startupfortune.com/sap-reportedly-plans-at-least-10000-job-cuts-to-remake-itself-for-ai/",
+      "retrieved_at": "2026-11-29T09:34:47+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C11",
+      "url": "https://startupfortune.com/sap-reportedly-plans-at-least-10000-job-cuts-to-remake-itself-for-ai/",
+      "quote": "That would be at least 9% of the global workforce.",
+      "origin": "startupfortune.com",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://startupfortune.com/sap-reportedly-plans-at-least-10000-job-cuts-to-remake-itself-for-ai/",
+      "retrieved_at": "2026-11-29T09:34:47+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C12",
+      "url": "https://startupfortune.com/sap-reportedly-plans-at-least-10000-job-cuts-to-remake-itself-for-ai/",
+      "quote": "SAP employed 113,076 full-time equivalents on September 30, about 2,300 more than a year earlier.",
+      "origin": "startupfortune.com",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://startupfortune.com/sap-reportedly-plans-at-least-10000-job-cuts-to-remake-itself-for-ai/",
+      "retrieved_at": "2026-11-29T09:34:47+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C13",
+      "url": "https://startupfortune.com/sap-reportedly-plans-at-least-10000-job-cuts-to-remake-itself-for-ai/",
+      "quote": "The results presentation also cited an efficiency run rate of more than €2 billion by the end of 2028.",
+      "origin": "startupfortune.com",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://startupfortune.com/sap-reportedly-plans-at-least-10000-job-cuts-to-remake-itself-for-ai/",
+      "retrieved_at": "2026-11-29T09:34:47+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C14",
+      "url": "https://startupfortune.com/sap-reportedly-plans-at-least-10000-job-cuts-to-remake-itself-for-ai/",
+      "quote": "chief executive Christian Klein said SAP was \"already seeing productivity gains of 20% across our central functions like finance, HR, and procurement.\"",
+      "origin": "startupfortune.com",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://startupfortune.com/sap-reportedly-plans-at-least-10000-job-cuts-to-remake-itself-for-ai/",
+      "retrieved_at": "2026-11-29T09:34:47+00:00",
       "quote_verified": true
     }
   ],
@@ -116,32 +260,72 @@
     {
       "claim_id": "C1",
       "verdict": "supported",
-      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+      "notes": "quote found on the page read"
     },
     {
       "claim_id": "C2",
       "verdict": "supported",
-      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+      "notes": "quote found on the page read"
     },
     {
       "claim_id": "C3",
       "verdict": "supported",
-      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+      "notes": "quote found on the page read"
     },
     {
       "claim_id": "C4",
       "verdict": "supported",
-      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+      "notes": "quote found on the page read"
     },
     {
       "claim_id": "C5",
       "verdict": "supported",
-      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+      "notes": "quote found on the page read"
     },
     {
       "claim_id": "C6",
       "verdict": "supported",
-      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C7",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C8",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C9",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C10",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C11",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C12",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C13",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C14",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
     }
   ],
   "summary": "combined ledger",

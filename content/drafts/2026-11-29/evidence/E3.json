@@ -1,0 +1,133 @@
+{
+  "candidate_id": "E3",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "SAP detected suspicious activity in its software-development environment and opened an investigation.",
+      "central": true,
+      "claim_type": "general"
+    },
+    {
+      "id": "C2",
+      "text": "DER SPIEGEL reported attackers allegedly stole SAP employees' authentication tokens and used them to copy and alter source code on GitHub.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C3",
+      "text": "SAP reported no indication of unauthorized access to customers' business data at the time of the cited reports.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C4",
+      "text": "The incident has been reported internally under the name 'Project Granite'.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C5",
+      "text": "SAP has not confirmed token theft, code copying or code alteration; those details remain unverified.",
+      "central": false,
+      "claim_type": "general"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "C1",
+      "url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "quote": "it detected suspicious activity in its software-development environment",
+      "origin": "shattered.io",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "retrieved_at": "2026-11-29T09:34:53+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C2",
+      "url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "quote": "attackers allegedly stole SAP employees’ authentication tokens and used them to copy and alter source code on GitHub",
+      "origin": "shattered.io",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "retrieved_at": "2026-11-29T09:34:53+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C3",
+      "url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "quote": "it reported no indication of unauthorized access to customers’ business data at the time of the cited reports",
+      "origin": "shattered.io",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "retrieved_at": "2026-11-29T09:34:53+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C4",
+      "url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "quote": "The internal name reported for the episode is Project Granite",
+      "origin": "shattered.io",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "retrieved_at": "2026-11-29T09:34:53+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C5",
+      "url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "quote": "It has not confirmed the token theft, the code copying, the code alteration, the affected repositories, the attack method or any use of artificial intelligence",
+      "origin": "shattered.io",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/",
+      "retrieved_at": "2026-11-29T09:34:53+00:00",
+      "quote_verified": true
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    }
+  ],
+  "summary": "Read at shattered.io; 5 claim(s) matched verbatim.",
+  "narrative_assessment": {
+    "source_perspectives": [],
+    "official_positions": [],
+    "competing_interpretations": [],
+    "independently_verified_facts": [],
+    "disputed_claims": [],
+    "propaganda_or_messaging_indicators": []
+  }
+}

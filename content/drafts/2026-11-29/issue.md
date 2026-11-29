@@ -1,56 +1,88 @@
-*SAP will eliminate at least 10,000 roles as it reshapes for AI; product, engineering and sales were asked to identify cuts.*
+*A development-environment breach, GitHub token access and mass AI-driven restructuring together change where SAP customers must focus security, governance and architecture controls.*
 
 ## This week's Signal
 
-**SAP to cut at least 10,000 jobs in AI reshaping**
+**SAP detects Project Granite development-environment breach**
 
-SAP plans to eliminate at least 10,000 positions as it reshapes its software business for the artificial intelligence era. The company framed the change as a response to rapid AI-driven shifts and asked all departments — notably product, engineering and sales — to identify potential cuts; SAP employs over 110,000 people worldwide.
+SAP detected suspicious activity in its software-development environment and opened an investigation on November 27, 2026, in an episode reported as Project Granite. DER SPIEGEL reported attackers stole employee authentication tokens and copied and altered GitHub source code, but SAP "has not confirmed the token theft, the code copying, the code alteration" and says it sees no indication of customer-data access so far.
 
-**What it changes:** For SAP customers and partners this raises near-term risk to delivery and support models — expect increased use of third-party vendors, reprioritisation of product roadmaps, and potential budget savings targets tied to vendor and services spend.
+**What it changes:** A confirmed compromise of a vendor development environment forces immediate supply-chain actions: audit/rebuild pipelines, mandatory code reviews, release freezes or reruns and likely unplanned security and remediation costs.
 
-Source: [CNBC](https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html)
+Source: [shattered.io](https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/)
 
 ## The Architect's Take
 
-### Who Wins When SAP Cuts 10,000 Jobs
+### Re-thinking developer access after Project Granite
 
-*Winners and losers · A practical read on which customers, partners and teams gain or lose from SAP’s AI-driven reshaping—and how those effects will show up in projects.*
+*Connecting the dots · Three incidents this week — a development breach, stolen GitHub token reports, and SAP’s AI-driven cuts — force customers to redesign access, pipelines and governance.*
 
-**A single factual anchor, and why it matters**
+**What happened — the facts to file under 'investigate'**
 
-Bloomberg reported that SAP is preparing a plan to eliminate at least 10,000 positions as it reshapes for the artificial intelligence era [1]. SAP framed the move by saying "The business environment in which we operate is changing rapidly through AI, and we are continuously reviewing how our organization and workforce need to evolve to remain successful," in a statement to CNBC [2]. The company also said "As part of this ongoing transformation, roles and functions will naturally change over time. Beyond this, no decisions have been made regarding any further measures. We do not comment on speculation" [3]. Beyond those statements, SAP did not provide further details [4]. Bloomberg added that all departments were asked to identify potential cuts, with product, engineering and sales in particular focus [5]. For scale, SAP employs more than 110,000 people worldwide [6].
+Question first: if attackers can move code inside a large vendor’s development environment, what does that say about how you give developers and automation access? Let’s start with the verified facts.
 
-Those are the verified facts and their limits. Everything that follows is my reading — clearly marked as judgement — about how those facts could translate into concrete winners and losers for customers, partners and internal groups.
+SAP detected suspicious activity in its software-development environment and opened an investigation. [1]
 
-**Winners — who gains, and through which mechanisms**
+DER SPIEGEL reported attackers allegedly stole SAP employees' authentication tokens and used them to copy and alter source code on GitHub. [2]
 
-My judgement: Cloud-native tooling vendors and hyperscalers are a non-obvious winner. If SAP reduces internal product and engineering capacity, customers still need capabilities; vendors that sell pre-built AI services, connectors and packaged accelerators can step in quickly, monetising gaps SAP leaves behind.
+SAP has been naming the incident internally 'Project Granite'. [3]
 
-My judgement: Customers who have already standardised on cloud S/4 processes and minimised custom code gain operational leverage. A smaller SAP product engineering presence accelerates the value of out-of-the-box, cloud-delivered features because these customers rely less on bespoke extensions and vendor hand-holding.
+Public reporting and SAP statements are inconsistent on specifics. SAP has not confirmed token theft, code copying or code alteration; those details remain unverified. [4]
 
-My judgement: In-house automation and platform teams that can integrate and operate AI tooling win control and margin. Where SAP pulls back from bespoke development, organisations with internal platform skills will retain the ability to compose, secure and iterate AI-driven features without expensive external engagements.
+SAP confirmed a security incident after the reports and has said its probe found no evidence of unauthorized access to customer business data; the company reiterated that position in comments to media on 27 Nov 2026. [5] [6]
 
-My judgement: Boutique consultancies and independent specialists focused on AI integrations can pick up demand. They are typically more nimble than big SIs and can sell targeted, outcome-focused projects to customers that need immediate help bridging capabilities.
+SAP reportedly restricted GitHub access, suspended automated development operations and replaced signing keys as containment measures. [7]
 
-**Losers — who pays, and how customers will feel it**
+It remains unknown whether altered code reached customer releases or whether proprietary code was accessed. [8]
 
-My judgement: Large system integrators that depend on long, labour-heavy engagements lose margin headroom. If SAP accelerates embedded AI features in its cloud stack, implementation work shifts toward platform services, smaller certified projects or hyperscaler-managed offerings — all of which compress traditional SI revenue pools.
+At the same time SAP is reportedly preparing to cut at least 10,000 positions and tie efficiency plans to AI, citing targets and reported productivity gains using its Joule tools; SAP had 113,076 full-time equivalents on 30 September. [9] [10] [12] [13] [11]
 
-My judgement: RISE customers face a mixed outcome. Some will benefit from simpler cloud features; others will lose influence. As SAP product teams shrink, institutional knowledge about product trade-offs and roadmap flexibility can evaporate, and customers who bought influence will find timelines and feature negotiations harder than before.
+**The pattern — why the breach, token reports and job cuts are one problem**
 
-My judgement: Organisations still on ECC are exposed. A reduced SAP engineering footprint raises reliance on third-party migration specialists and support vendors; customers will feel this as higher fees for migration work, longer lead times for bespoke tooling and heavier vendor management burdens.
+Here’s the link I want you to see: a development-environment incident, alleged credential theft and a public push to centralise and automate work under AI together change the failure modes of software supply chains. [1] [2] [7] [9] [12] [13]
 
-My judgement: Third-party support vendors are both winners and losers. Those positioned to take long-tail ECC support work can grow revenue; across the market, however, competition and commoditisation will push down per-ticket margins and increase time-to-resolution for non-standard issues.
+Fact: SAP took containment steps that included restricting developer tooling and rotating keys. [7]
 
-My judgement: SAP itself runs asymmetric risk and reward. Cost reduction and faster productisation of AI features are possible upsides, but customer trust and partner relationships are fragile assets. Customers will notice through thinner roadmap engagement, slower fixes for complex problems and a shift toward packaged capabilities rather than bespoke solutions.
+My judgement: that reaction is textbook for a privilege-concentration failure. If organisations reduce headcount and lean into centralised, AI-driven pipelines, you end up with fewer human gatekeepers and more high-privilege machine identities. Those identities — tokens, CI service accounts, signing keys — become amplified single points of failure. (Judgement — I flag this as interpretation, not a confirmed causal chain.)
 
-If you want to change my view, show me a detailed SAP roadmap that ties specific AI features to committed headcount and delivery SLAs. Until then, treat this as an architecture-level trade-off between velocity, supportability and vendor dependency.
+Counterpoint and uncertainty: the most serious technical allegations (token theft, code alteration, whether customers were affected) remain unverified in public reporting. Treat that uncertainty as a constraint: plan for the risk, but don’t assert the worst as fact. [4] [8] [5]
+
+**What SAP customers should change now — specific controls and governance**
+
+Keep it practical: align actions to the facts and to the remaining uncertainties.
+
+1) Segment and shorten credentials. Treat human and CI/CD identities differently: enforce least privilege, require short-lived credentials and use just-in-time elevation for code pushes. (Judgement: the alleged token story makes this urgent.) [2] [7]
+
+2) Add immutable provenance in your pipeline. Require signed, auditable build artifacts and independent verification gates before any customer-facing release. If whether altered code reached releases is unknown, make verification mandatory. [8]
+
+3) Compensate for centralisation. If you centralise development or cut roles, enforce multi-party approvals for changes to pipelines, automate key rotation, and deploy anomaly detection on developer and CI activity. (Judgement: centralisation without compensating controls increases systemic risk.) [9] [12] [13]
+
+I’m not asserting SAP has definitively suffered the worst alleged outcomes — the facts are mixed and still emerging. [4] [5] [6] But the combination of a development-environment incident plus an explicit AI-first efficiency push should be enough for every SAP customer to re-examine who holds the keys, who can change code, and how you prove a build is safe.
 
 **What to watch**
 
-- SAP publishes any headcount or organisational decisions tied to AI (public announcement).
-- SAP releases a detailed product roadmap that links AI features to delivery timelines and support commitments.
-- Statements from major SIs or hyperscalers about expanded SAP AI partnerships or migration services.
+- SAP's public investigation findings and any final incident report
+- Disclosure if altered or proprietary code reached customer releases
+- Details and timeline of SAP's workforce reduction and restructuring plans
+
+## 2 things that moved
+
+**1. SAP plans 10,000-plus job cuts to remake for AI**
+*Ecosystem*
+
+SAP is preparing a plan to cut at least 10,000 positions, a move reported on Thursday, November 26, 2026, as it reshapes for AI. The reduction would be at least 9% of headcount against 113,076 full-time equivalents on September 30. Management cites AI-driven productivity gains and targets an efficiency run rate of more than €2 billion by end of 2028.
+
+**What it changes:** Expect pressure to re-scope headcounted licence models, accelerate retraining and redeployment budgets, and factor a €2bn efficiency target into near-term workforce and transformation costs.
+
+Source: [startupfortune.com](https://startupfortune.com/sap-reportedly-plans-at-least-10000-job-cuts-to-remake-itself-for-ai/) · vendor source, not independently confirmed
+
+**2. SAP confirms security incident after alleged GitHub token access**
+*Licensing & commercials*
+
+SAP confirmed a security incident after reports that attackers used stolen employee authentication tokens to copy and alter source code on GitHub. SAP told BleepingComputer it has found "no evidence of unauthorized access to customer business data" (27 Nov 2026), while reportedly restricting GitHub access, suspending automated operations and replacing signing keys. Whether altered code reached customer releases remains unknown.
+
+**What it changes:** You must assume potential integrity and supply-chain risk in development pipelines, budget for emergency code audits and signing-key rotations, and temporarily restrict automated deployments until internal verification completes.
+
+Source: [digg.com](https://digg.com/tech/ktp73f7p) · vendor source, not independently confirmed
 
 ## Deadline Radar
 
@@ -66,12 +98,19 @@ Dated SAP changes to plan around, soonest first.
 
 ## Sources for the Take
 
-1. SAP is preparing a plan to eliminate at least 10,000 positions as the German firm reshapes its software business for the artificial intelligence era, Bloomberg reported on Thursday, citing people familiar with the matter. ([CNBC](https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html))
-2. "The business environment in which we operate is changing rapidly through AI, and we are continuously reviewing how our organization and workforce need to evolve to remain successful," SAP said in a statement to CNBC. ([CNBC](https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html))
-3. "As part of this ongoing transformation, roles and functions will naturally change over time. Beyond this, no decisions have been made regarding any further measures. We do not comment on speculation." ([CNBC](https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html))
-4. The company did not provide any further details on potential job cuts. ([CNBC](https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html))
-5. Bloomberg reported that all departments had been asked to identify potential cuts, with product, engineering and sales in particular focus. ([CNBC](https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html))
-6. SAP employs more than 110,000 people worldwide. ([CNBC](https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html))
+1. SAP detected suspicious activity in its software-development environment and opened an investigation. ([shattered.io](https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/))
+2. DER SPIEGEL reported attackers allegedly stole SAP employees' authentication tokens and used them to copy and alter source code on GitHub. ([shattered.io](https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/))
+3. The incident has been reported internally under the name 'Project Granite'. ([shattered.io](https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/))
+4. SAP has not confirmed token theft, code copying or code alteration; those details remain unverified. ([shattered.io](https://shattered.io/sap-project-granite-cyberattack-github-tokens-source-code-five-claims-unconfirmed-nov-27/))
+5. SAP confirmed a security incident after reports attackers used stolen employee authentication tokens to copy and alter source code on GitHub. ([digg.com](https://digg.com/tech/ktp73f7p))
+6. SAP said its investigation has found no evidence of unauthorized access to customer business data (statement to BleepingComputer, 27 Nov 2026). ([digg.com](https://digg.com/tech/ktp73f7p))
+7. SAP reportedly restricted GitHub access, suspended automated development operations and replaced signing keys as protective measures. ([digg.com](https://digg.com/tech/ktp73f7p))
+8. It remains unknown whether altered code reached customer releases or whether proprietary code was accessed. ([digg.com](https://digg.com/tech/ktp73f7p))
+9. SAP is preparing to cut at least 10,000 positions to reshape for AI. ([startupfortune.com](https://startupfortune.com/sap-reportedly-plans-at-least-10000-job-cuts-to-remake-itself-for-ai/))
+10. The proposed cuts would equal at least 9% of SAP's global workforce. ([startupfortune.com](https://startupfortune.com/sap-reportedly-plans-at-least-10000-job-cuts-to-remake-itself-for-ai/))
+11. SAP had 113,076 full-time equivalents on September 30. ([startupfortune.com](https://startupfortune.com/sap-reportedly-plans-at-least-10000-job-cuts-to-remake-itself-for-ai/))
+12. SAP targets an AI-driven efficiency run rate of more than €2 billion by end of 2028. ([startupfortune.com](https://startupfortune.com/sap-reportedly-plans-at-least-10000-job-cuts-to-remake-itself-for-ai/))
+13. Management reports seeing roughly 20% productivity gains in central functions using Joule. ([startupfortune.com](https://startupfortune.com/sap-reportedly-plans-at-least-10000-job-cuts-to-remake-itself-for-ai/))
 
 ---
 
