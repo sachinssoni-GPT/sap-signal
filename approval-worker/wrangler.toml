@@ -2,10 +2,8 @@ name = "sap-signal-approval"
 main = "src/index.js"
 compatibility_date = "2025-06-01"
 
-# One cron: the weekly draft, Sunday 00:30 UTC = 06:00 IST, on time. (Cloudflare's free plan allows 5 crons
-# per ACCOUNT; Undercurrent's worker uses 4, so this is the last one.) GitHub's schedule stays as a backup.
-[triggers]
-crons = ["30 0 * * SUN"]
+# No cron here: the free plan's 5 cron triggers per account are all used. The weekly draft is started by
+# the Undercurrent Worker's daily 06:10 IST trigger on Sundays (event sig-weekly).
 
 [vars]
 # owner/repo that holds the SAP Signal pipeline
