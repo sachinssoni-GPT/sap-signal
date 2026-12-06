@@ -1,0 +1,3 @@
+If SAP-owned code was modified, what systems should you inspect first? Start with CI/CD, artifact stores and transports. Save this carousel to guide your Monday triage and planning. #SAP #Security
+
+The full issue: https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7527322632673988608

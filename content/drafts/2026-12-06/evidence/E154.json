@@ -1,0 +1,133 @@
+{
+  "candidate_id": "E154",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "SAP customers can pay for one-year extended maintenance at an extra 2% of the original contract licence fee.",
+      "central": true,
+      "claim_type": "general"
+    },
+    {
+      "id": "C2",
+      "text": "Mainstream support for ECC 6 ends on 31 December 2027.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C3",
+      "text": "UKISUG research found 44% of surveyed senior IT decision-makers predominantly still use ECC.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C4",
+      "text": "Conor Riordan says the 'cliff edge' of 2027 is removed because extended maintenance is available.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C5",
+      "text": "SAP has introduced AI agents claimed to reduce ECC upgrade cycle time by up to 40%.",
+      "central": false,
+      "claim_type": "general"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "C1",
+      "url": "https://www.computerweekly.com/podcast/SAP-ECC-6-support-A-Computer-Weekly-Downtime-Upload-podcast",
+      "quote": "If they have to pay to extend SAP maintenance for a year, which is an extra 2%, this is marginal money compared to rushing into a decision,",
+      "origin": "computerweekly.com",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.computerweekly.com/podcast/SAP-ECC-6-support-A-Computer-Weekly-Downtime-Upload-podcast",
+      "retrieved_at": "2026-12-06T09:23:38+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C2",
+      "url": "https://www.computerweekly.com/podcast/SAP-ECC-6-support-A-Computer-Weekly-Downtime-Upload-podcast",
+      "quote": "Although mainstream support for ECC 6 ends on 31 December 2027, 28% of delegates attending his keynote presentation at the UKISUG Connect 26 conference, said they have agreed a date to migrate off ECC.",
+      "origin": "computerweekly.com",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.computerweekly.com/podcast/SAP-ECC-6-support-A-Computer-Weekly-Downtime-Upload-podcast",
+      "retrieved_at": "2026-12-06T09:23:38+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C3",
+      "url": "https://www.computerweekly.com/podcast/SAP-ECC-6-support-A-Computer-Weekly-Downtime-Upload-podcast",
+      "quote": "Research conducted by UKISUG among 39 senior IT decision-makers at member organisations in the UK and Ireland between 1 October and 6 November 2026 found that 44% say they are predominantly using ECC.",
+      "origin": "computerweekly.com",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.computerweekly.com/podcast/SAP-ECC-6-support-A-Computer-Weekly-Downtime-Upload-podcast",
+      "retrieved_at": "2026-12-06T09:23:38+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C4",
+      "url": "https://www.computerweekly.com/podcast/SAP-ECC-6-support-A-Computer-Weekly-Downtime-Upload-podcast",
+      "quote": "The cliff edge of 2027 isn't a cliff edge anymore because you can take extended maintenance,",
+      "origin": "computerweekly.com",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.computerweekly.com/podcast/SAP-ECC-6-support-A-Computer-Weekly-Downtime-Upload-podcast",
+      "retrieved_at": "2026-12-06T09:23:38+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C5",
+      "url": "https://www.computerweekly.com/podcast/SAP-ECC-6-support-A-Computer-Weekly-Downtime-Upload-podcast",
+      "quote": "SAP has introduced AI agents to help reduce the cycle time for an ECC upgrade by up to 40%.",
+      "origin": "computerweekly.com",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.computerweekly.com/podcast/SAP-ECC-6-support-A-Computer-Weekly-Downtime-Upload-podcast",
+      "retrieved_at": "2026-12-06T09:23:38+00:00",
+      "quote_verified": true
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    }
+  ],
+  "summary": "Read at computerweekly.com; 5 claim(s) matched verbatim.",
+  "narrative_assessment": {
+    "source_perspectives": [],
+    "official_positions": [],
+    "competing_interpretations": [],
+    "independently_verified_facts": [],
+    "disputed_claims": [],
+    "propaganda_or_messaging_indicators": []
+  }
+}
