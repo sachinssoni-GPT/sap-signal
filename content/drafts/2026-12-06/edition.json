@@ -2,17 +2,17 @@
   "edition_date": "2026-12-06",
   "edition_id": "2026-12-06",
   "issue_no": 4,
-  "run_id": "20261206-092307",
-  "title": "What to inspect after SAP's GitHub token breach",
-  "description": "A practical, ordered checklist of systems, code and teams to triage after attackers altered SAP source code in GitHub.",
+  "run_id": "20261206-092743",
+  "title": "What to check after SAP’s GitHub breach",
+  "description": "Walks your SAP landscape through the specific checks across developer access, CI/CD and provenance you must run now.",
   "lead_id": "E4",
   "stories": [
     {
       "rank": 1,
       "candidate_id": "E4",
-      "headline": "SAP investigates GitHub token breach that altered source code",
-      "summary": "SAP opened an investigation after it “identified suspicious activity” and took protective measures on Nov. 30, 2026. Unknown attackers gained access to its GitHub environment and, using employees' authentication tokens, copied and changed source code. SAP says it has found no evidence of unauthorized access to customer business data so far.",
-      "why_it_matters": "If source repositories or signing keys were altered, expect immediate costs for code audits, build-pipeline lockdowns, manual verification of libraries and possible rebuilds of affected deliverables — and pause automated dependency updates until verified.",
+      "headline": "SAP investigates GitHub breach that altered source code",
+      "summary": "SAP is investigating a breach in which attackers gained access to its GitHub environment and used employee authentication tokens to copy and change source code. SAP said its investigation so far has found \"no evidence of unauthorized access to customer business data\" and Onapsis is monitoring and advising customers to pause automated updates like Dependabot or Renovate.",
+      "why_it_matters": "Expect immediate effort and budget reallocation for code integrity audits, CI/CD lockdowns and manual review controls to validate SAP-delivered libraries and prevent supply-chain tampering.",
       "confidence": "developing",
       "score": 85.0,
       "sources": [
@@ -51,11 +51,11 @@
     {
       "rank": 2,
       "candidate_id": "E7",
-      "headline": "SAP to cut at least 10,000 jobs under AI restructuring",
-      "summary": "SAP is preparing to remove at least 10,000 positions as it reshapes its business for the AI era, Bloomberg reported on November 26. The reductions would equal at least 9% of staff worldwide. Germany’s workforce has protection through 2028, while ECC extended maintenance ends at the end of 2030.",
-      "why_it_matters": "Expect nearer-term pressure on delivery capacity, retraining budgets and vendor contracts as SAP accelerates AI-driven productivity and shifts headcount versus prior voluntary-only programs.",
+      "headline": "SAP preparing to cut at least 10,000 positions",
+      "summary": "SAP is assembling a plan to eliminate at least 10,000 roles, about 9% of its workforce, as it shifts the business for AI productivity gains. The company plans to begin reporting AI-related revenue as a separate measure in January, grouping AI use, transformation tools and Business Data Cloud. This follows a similar 2024 program that cost about €3 billion.",
+      "why_it_matters": "Expect downward pressure on headcount and partner staffing models, potential short-term restructuring costs near prior €3 billion levels, and clearer separation of AI-driven revenue that will make labor-related savings visible in future P&L lines.",
       "confidence": "high",
-      "score": 63.0,
+      "score": 68.0,
       "sources": [
         {
           "origin": "ERP Today",
@@ -85,10 +85,10 @@
     },
     {
       "rank": 3,
-      "candidate_id": "E154",
-      "headline": "UKISUG: Extended support (extra 2%) softens ECC 6 2027 deadline",
-      "summary": "Paying for one-year extended maintenance at an extra 2% gives organisations more runway than the 31 December 2027 mainstream support deadline, alleviating the migration rush. UKISUG research shows 44% still predominantly run ECC, and the user-group chair says extended maintenance removes the 'cliff edge' while SAP AI agents can cut upgrade cycle time by up to 40%.",
-      "why_it_matters": "Buy-a-year extended maintenance (≈+2%) lets you defer or pace an S/4HANA migration, reducing near-term capex on migration contractors but adding a modest recurring maintenance line to the budget.",
+      "candidate_id": "E153",
+      "headline": "UKISUG: Extended maintenance removes ECC 6 2027 cliff edge",
+      "summary": "SAP ECC 6's mainstream support moves to extended options, removing the sharp migration deadline: mainstream support ends 31 December 2027, but organisations can pay an extra 2% for one-year extended maintenance. UKISUG research found 44% still predominantly use ECC, and SAP says new AI agents can cut upgrade cycle time by up to 40%. The user-group chair calls the deadline \"not a cliff edge\" because extended maintenance exists.",
+      "why_it_matters": "You can budget a marginal 2% maintenance extension to buy time for S/4HANA, cloud and AI decisions, reducing immediate migration headcount and contractor peak demand.",
       "confidence": "developing",
       "score": 60.0,
       "sources": [
@@ -108,49 +108,50 @@
   ],
   "take": {
     "format": "landscape_impact",
-    "title": "What to inspect after SAP's GitHub token breach",
-    "dek": "A practical, ordered checklist of systems, code and teams to triage after attackers altered SAP source code in GitHub.",
+    "title": "What to check after SAP’s GitHub breach",
+    "dek": "Walks your SAP landscape through the specific checks across developer access, CI/CD and provenance you must run now.",
     "sections": [
       {
-        "heading": "Start with the supply chain and CI/CD that pulls SAP code",
-        "body": "Question first: where in your landscape do copies of SAP-owned source code land automatically?\n\nFact: SAP said unknown attackers gained access to its GitHub environment [C2]. SAP also said attackers used employees’ authentication tokens to copy and modify SAP source code [C3]. SAP says it is investigating and has implemented measures to protect customers and systems [C1].\n\nMy read: anything that automatically pulls SAP-signed packages, repository mirrors or vendor libraries is the most likely route for altered code to reach your runtime.\n\nCheck these in the order an architect cares about coupling and blast radius:\n\n• CI/CD pipelines and build agents that pull from GitHub or SAP-related feeds. Identify jobs that run unattended dependency updates or mirror repos into internal artifact stores.\n\n• Artifact repositories (container registries, Maven, npm, NuGet) that may hold SAP packages or vendor artifacts. If pipelines ingest packages automatically, mark those pipelines high risk.\n\n• Git integrations on SAP BTP, Cloud Foundry buildpacks or hosted runtimes that deploy from Git — they can propagate changed code to runtime fast.\n\n• Integration middleware (PO, Integration Suite iFlows, ESBs) that reference SDKs or libraries sourced from SAP GitHub; a poisoned upstream library can change message handling or auth flows.\n\nFact-based action: Onapsis advised customers to pause automated supply updates and require manual review for SAP packages [C5]. That is a sensible containment step while you verify integrity.\n\nJudgement: pause is not the same as permanent lockdown. Pause buys time. The next step is to demand verifiable data from SAP (affected repo names, commit identifiers and artifact hashes) or from a trusted third party so you can match what you run against what was altered."
+        "heading": "If attackers used employee tokens at SAP, what do you check first?",
+        "body": "What would you do if an attacker copied and altered source in a vendor's GitHub using employee tokens? SAP says it is investigating access to its GitHub environment [C1]. The company also says attackers used employee authentication tokens to copy and change SAP source code [C2].\n\nFact: SAP’s investigation so far shows no evidence of unauthorized access to customer business data [C3]. I flag that as important context but not a reason to relax controls. Fact and judgment are different axes here: code provenance and CI integrity are risks even when customer data hasn’t been accessed.\n\nMy judgment: the attack pattern reported—abuse of developer and CI credentials—maps directly to a tactical checklist every SAP architect should run across repos, pipelines and delivery automation."
       },
       {
-        "heading": "Expand to transports, custom code, teams and contracts; two things for Monday",
-        "body": "Now widen from supply to control and people.\n\n• Transport systems and change control (CTS, ChaRM). Audit recent imports and staged transports for unexpected entries.\n\n• On-prem and cloud ABAP repositories and any vendor-supplied source you host. Compare recent commits and begin a checksum/signature verification sweep for imported artifacts.\n\n• Integration touchpoints: RFC endpoints, OData services, IDoc receivers and adapters that could be affected by modified libraries or tools.\n\n• Third parties and SIs: list vendors with automation that pulls SAP packages or who hold push permissions on your systems. Review the authorisations you’ve granted them.\n\nMobilise these roles immediately: CISO/security for token and log forensics; DevOps/CI owners to quarantine pipelines; Platform/BASIS to review transports and runtime; integration owners to validate adapters; and procurement/legal to review vendor rights and SLAs.\n\nFact: SAP said its investigation so far found no evidence of unauthorized access to customer business data [C4]. That reduces immediate concern about data exfiltration, but it doesn’t remove the need to verify code integrity inside your stack.\n\nAddressing operational risk (judgement): pausing automated updates can disrupt legitimate deliveries and emergency patches. Use a staged approach: pause automated ingestion for non-production first, require manual approval gates for production, and keep a small, reviewed emergency channel for critical security patches.\n\nDemand from SAP (recommendation): publish a list of affected repositories, commits and artifact hashes and provide a remediation playbook with verification steps. If SAP won’t, insist a trusted third party or vendor transparency report produce those identifiers so you can validate your estate.\n\nFirst two things to do on Monday:\n\n1) Pause or block automated supply updates for SAP-sourced packages, require manual review and track approvals. Owner: CISO + Head of DevOps. Deadline: as soon as possible. Success criteria: no unattended package merges into production without an audit trail and manual sign-off.\n\n2) Quarantine and rotate CI/CD credentials and tokens that access SAP repositories; audit recent pipeline runs and isolate jobs that pull SAP code. Owner: DevOps security. Success criteria: all tokens rotated, suspicious jobs disabled, and an initial checksum report begun for critical artifacts.\n\nIf you do nothing else, stop automated ingestion and start triaging pipelines. That limits blast radius while you verify integrity."
+        "heading": "What we know, what we don’t, and the risk pathways to map",
+        "body": "Knowns: attackers gained access to SAP’s GitHub and used employee tokens to copy and change source [C1] [C2]. Onapsis is monitoring and has published mitigation advice aimed at SAP customers [C4]. They specifically advise pausing automated delivery updates like Dependabot and Renovate and requiring manual review [C5].\n\nUnknowns important to you: token scopes and lifetimes in your environment; whether the altered SAP source ever reached builds used by customers; whether CI runners in your landscape trust upstream artifacts without signature checks. These are the precise gaps an attacker leverages.\n\nRisk pathways to map now: (1) compromised personal access tokens or service-account tokens that can push/merge, (2) CI/CD runners with stored secrets that perform deploys or create transports, (3) automated dependency bots that can introduce changes upstream and auto-merge, and (4) third-party vendors or SIs with repo or pipeline privileges.\n\nMy judgment: treat each pathway as independently exploitable until you can prove otherwise with logs, token inventories and artifact provenance."
+      },
+      {
+        "heading": "The ordered checklist an architect should run today (with owners and verification)",
+        "body": "1) Inventory credentials and tokens (Owner: DevSecOps lead). Fact-action: list all active PATs, OAuth apps, SSH keys and service-account tokens that can push, merge or run CI for SAP-adjacent repos. Verification: produce an exported list with last-used timestamps and scopes.\n\n2) Lock down CI/CD runners and secrets (Owner: Security Ops). Fact-action: require re-authentication for runners, rotate any secrets stored in pipelines, and treat any pipeline-stored token as compromised until proven clean. Verification: a signed change record showing rotated secrets and a test job that runs with rotated credentials.\n\n3) Pause automated dependency merges (Owner: Release Manager). Onapsis has advised pausing Dependabot/Renovate and requiring manual review; apply that immediately for repos that can auto-merge or auto-deploy [C5] [C4]. Verification: dependency automation disabled and an approval gate added to PR merges.\n\n4) Audit artifact provenance and build logs (Owner: Build/Release engineer). Fact-action: verify signatures or hashes for builds that create transports, containers or deployment artifacts; record identities that triggered each build step. Verification: a provenance log for the last N builds and a signed attestation for transport-creating jobs.\n\n5) Call vendors and SI teams (Owner: IT Sourcing/PMO). Fact-action: require proof of token rotation, pipeline audit summaries, and a remediation timeline. Verification: written evidence and an updated access control list."
+      },
+      {
+        "heading": "First two things to do on Monday — decisive, owned, measurable",
+        "body": "1) Revoke and rotate all high-privilege developer and CI tokens. Owner: DevSecOps lead. Measurable: produce the rotated-token inventory and run a CI job that proves workflows succeed with the new credentials. My judgment: short-lived credentials materially shrink the attack window.\n\n2) Pause automated dependency delivery and enforce manual PR reviews for any change that can reach build or deploy steps. Owner: Release Manager. Measurable: Dependabot/Renovate disabled or set to notify-only, and an approval gate enforced for merges to main branches. This follows Onapsis mitigation advice while you triage [C5] [C4].\n\nIf you want to change my view, show me a recent, queryable provenance history for all transport-creating jobs and a tested, documented playbook that revokes and verifies secrets within one business hour."
       }
     ],
     "watch": [
-      "Public update from SAP on the investigation and any list of affected repositories or commits",
-      "Further guidance from Onapsis or other supply-chain security firms on package verification best-practices"
+      "SAP’s investigation updates about the GitHub access and root cause",
+      "Any expanded technical guidance from Onapsis with concrete, versioned steps",
+      "Notices from vendors and SIs confirming token and pipeline rotations"
     ],
-    "social_post": "If SAP's GitHub tokens were used to alter source code, pause automated package updates, quarantine CI/CD jobs and audit transports. Start there.",
-    "seo_description": "Ordered checklist for architects: which SAP systems, code and teams to inspect first after a GitHub token breach altered source code.",
-    "slug": "inspect-after-sap-github-token-breach"
+    "social_post": "If attackers altered SAP source via employee tokens, start with token inventory, pause delivery bots and prove artifact provenance—rotate and require manual reviews Monday.",
+    "seo_description": "Architect checklist after SAP’s GitHub breach: token rotation, pause Dependabot, CI provenance and measurable immediate actions.",
+    "slug": "sap-github-breach-checklist"
   },
   "take_ids": [
     "E4"
   ],
   "take_from_notes": false,
-  "intro": "SAP’s GitHub token breach changed source code—here’s what to check across your landscape first.",
+  "intro": "A breached GitHub environment that altered SAP source code forces a developer-access and CI/CD reset across landscapes.",
   "linkedin": {
-    "share_post": "SAP’s GitHub token breach changed source code — here’s what to check first.\n\nIf attackers altered SAP-owned repositories, anything that automatically pulls SAP packages is your highest risk. I wrote a short, ordered checklist that starts with CI/CD and artifact stores, then widens to transports, ABAP repos, integration touchpoints and third parties. Pause automated supply updates for non-production, rotate CI/CD tokens, and start checksum verification on critical artifacts—those are the immediate, practical steps.\n\nThis issue also covers operational trade-offs and who to mobilise across security, DevOps and platform teams. Also in this edition: SAP job cuts under AI restructuring, and UKISUG’s extended support update for ECC 6.",
-    "story_post": "[YOUR STORY: a time an integration broke at go-live because...?]\n\nI don’t have a suitable personal anecdote to share for this particular breach, so I’ll be direct about the lesson instead.\n\nAfter twenty years of architecting SAP landscapes, I’ve learned one hard rule: automatic trust in upstream code increases coupling and multiplies blast radius. When a vendor or upstream repo is compromised, the quickest path for altered code into your runtime is the automation you built to make your life easier.\n\nSo the practical takeaway is simple and boring: make ingestion explicit. Pause unattended package updates, add manual gates for production, and keep a tightly controlled emergency channel for critical patches. Rotate and quarantine pipeline credentials immediately. Start checksum or signature verification for any imported artifact.\n\nTreat this as an exercise in reducing implicit trust across your delivery chain. For the full checklist and who to mobilise first, see the newsletter.",
+    "share_post": "A breached GitHub environment altered SAP source code.\n\nThe immediate risk isn't just stolen code—it's broken provenance and CI trust. If attackers used employee tokens to copy and change source, every repo, pipeline and runner that touches builds needs a checklist and an owner right now.\n\nIn this week’s Take I walk through concrete, ordered checks: inventory tokens, rotate pipeline secrets, pause automated dependency merges, and verify build provenance. Each step has an owner and a measurable verification you can demand from your teams.\n\nAlso in this issue: SAP preparing to cut at least 10,000 positions; UKISUG announces extended maintenance removing the 2027 cliff edge.",
+    "story_post": "If attackers can use developer tokens to alter source, the weakest link isn’t the code. It’s the process that treats credentials and pipelines as invisible plumbing.\n\nOver two decades of running SAP landscapes I’ve learned to read systems like architecture—dependencies, interfaces, who must change when one component moves. When I hear “GitHub breach altered source via employee tokens,” I immediately think: which tokens can push, which CI runners have secrets, which automated bot can merge without review?\n\nMy practical takeaway: treat developer and pipeline credentials as incident-scope items. Revoke and rotate high-privilege tokens fast. Pause any automated dependency delivery that can reach build or deploy steps. Verify provenance for any job that creates transports or artifacts before you trust downstream systems.\n\n[YOUR STORY: a short example from when an integration or build caused a surprise at go-live and what the immediate fix was]\n\nRead the full checklist in this week’s newsletter for owners and measurable verification steps.",
     "story_needs_input": true,
-    "carousel_caption": "If SAP-owned code was modified, what systems should you inspect first? Start with CI/CD, artifact stores and transports. Save this carousel to guide your Monday triage and planning. #SAP #Security",
-    "carousel_title": "Inspect After GitHub Breach"
+    "carousel_caption": "A brief planning aid: map token, CI and vendor risk today. Save this carousel to run your Monday checklist and keep a dated audit trail for each verification. #SAP #security",
+    "carousel_title": "Breach & Deadlines"
   },
   "deadlines_new": [
     {
-      "item": "extended maintenance ends 2030",
-      "product": "General SAP operations",
-      "date": "2030-12-31",
-      "kind": "end_of_extended_maintenance",
-      "source": "https://erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions/",
-      "status": "new"
-    },
-    {
-      "item": "ECC 6 mainstream ends in 2027",
+      "item": "End of mainstream maintenance",
       "product": "SAP ECC 6.0 (EHP 6-8)",
       "date": "2027-12-31",
       "kind": "end_of_mainstream_maintenance",
@@ -183,13 +184,13 @@
         "name": "word_count_in_range",
         "passed": true,
         "severity": "info",
-        "detail": "640 words (aim 400-650)"
+        "detail": "611 words (aim 400-650)"
       },
       {
         "name": "has_sections",
         "passed": true,
         "severity": "info",
-        "detail": "2 sections"
+        "detail": "4 sections"
       },
       {
         "name": "headings_are_specific",
@@ -213,15 +214,14 @@
         "name": "title_length",
         "passed": true,
         "severity": "info",
-        "detail": "8 words"
+        "detail": "7 words"
       }
     ],
     "issues": [],
     "feedback": ""
   },
   "warnings": [
-    "thin issue: only 3 items could be read and checked",
-    "QA: characters the image fonts can't draw were replaced: ['U+2248']"
+    "thin issue: only 3 items could be read and checked"
   ],
   "status": "draft"
 }

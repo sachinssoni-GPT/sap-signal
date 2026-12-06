@@ -1,0 +1,133 @@
+{
+  "candidate_id": "E7",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "SAP is planning to remove at least 10,000 positions as part of an AI-era reshaping of the company.",
+      "central": true,
+      "claim_type": "general"
+    },
+    {
+      "id": "C2",
+      "text": "The cuts would affect at least 9% of SAP's global workforce, with labor talks possibly changing the final number.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C3",
+      "text": "Germany — SAP's largest workforce location — has a labor council guarantee of employment through 2028.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C4",
+      "text": "SAP told customers the company sees migration work as a major obstacle because ECC extended maintenance ends at the end of 2030.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C5",
+      "text": "Bloomberg reported the headcount plan on November 26, citing people familiar with the matter.",
+      "central": false,
+      "claim_type": "general"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "C1",
+      "url": "https://erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions/",
+      "quote": "remove at least 10,000 positions as it reshapes its software business for the AI era",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions/",
+      "retrieved_at": "2026-12-06T09:23:43+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C2",
+      "url": "https://erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions/",
+      "quote": "The cuts would reach at least 9% of employees worldwide",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions/",
+      "retrieved_at": "2026-12-06T09:23:43+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C3",
+      "url": "https://erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions/",
+      "quote": "Germany holds SAP’s largest workforce, where the labor council secured a guarantee of employment through 2028.",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions/",
+      "retrieved_at": "2026-12-06T09:23:43+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C4",
+      "url": "https://erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions/",
+      "quote": "whose extended maintenance ends at the end of 2030.",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions/",
+      "retrieved_at": "2026-12-06T09:23:43+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C5",
+      "url": "https://erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions/",
+      "quote": "Bloomberg reported on November 26, citing people familiar with the matter.",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions/",
+      "retrieved_at": "2026-12-06T09:23:43+00:00",
+      "quote_verified": true
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    }
+  ],
+  "summary": "Read at erp.today; 5 claim(s) matched verbatim.",
+  "narrative_assessment": {
+    "source_perspectives": [],
+    "official_positions": [],
+    "competing_interpretations": [],
+    "independently_verified_facts": [],
+    "disputed_claims": [],
+    "propaganda_or_messaging_indicators": []
+  }
+}

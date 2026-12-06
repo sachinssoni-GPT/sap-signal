@@ -1,0 +1,18 @@
+[
+  {
+    "item": "extended maintenance ends 2030",
+    "product": "General SAP operations",
+    "date": "2030-12-31",
+    "kind": "end_of_extended_maintenance",
+    "source": "https://erp.today/sap-reportedly-preparing-to-cut-at-least-10000-positions/",
+    "status": "new"
+  },
+  {
+    "item": "ECC 6 mainstream ends in 2027",
+    "product": "SAP ECC 6.0 (EHP 6-8)",
+    "date": "2027-12-31",
+    "kind": "end_of_mainstream_maintenance",
+    "source": "https://www.computerweekly.com/podcast/SAP-ECC-6-support-A-Computer-Weekly-Downtime-Upload-podcast",
+    "status": "new"
+  }
+]

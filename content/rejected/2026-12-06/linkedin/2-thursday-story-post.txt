@@ -1,0 +1,11 @@
+[YOUR STORY: a time an integration broke at go-live because...?]
+
+I don’t have a suitable personal anecdote to share for this particular breach, so I’ll be direct about the lesson instead.
+
+After twenty years of architecting SAP landscapes, I’ve learned one hard rule: automatic trust in upstream code increases coupling and multiplies blast radius. When a vendor or upstream repo is compromised, the quickest path for altered code into your runtime is the automation you built to make your life easier.
+
+So the practical takeaway is simple and boring: make ingestion explicit. Pause unattended package updates, add manual gates for production, and keep a tightly controlled emergency channel for critical patches. Rotate and quarantine pipeline credentials immediately. Start checksum or signature verification for any imported artifact.
+
+Treat this as an exercise in reducing implicit trust across your delivery chain. For the full checklist and who to mobilise first, see the newsletter.
+
+This week's full Take is in the newsletter: https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7527322632673988608

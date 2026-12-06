@@ -1,11 +1,11 @@
-[YOUR STORY: a time an integration broke at go-live because...?]
+If attackers can use developer tokens to alter source, the weakest link isn’t the code. It’s the process that treats credentials and pipelines as invisible plumbing.
 
-I don’t have a suitable personal anecdote to share for this particular breach, so I’ll be direct about the lesson instead.
+Over two decades of running SAP landscapes I’ve learned to read systems like architecture—dependencies, interfaces, who must change when one component moves. When I hear “GitHub breach altered source via employee tokens,” I immediately think: which tokens can push, which CI runners have secrets, which automated bot can merge without review?
 
-After twenty years of architecting SAP landscapes, I’ve learned one hard rule: automatic trust in upstream code increases coupling and multiplies blast radius. When a vendor or upstream repo is compromised, the quickest path for altered code into your runtime is the automation you built to make your life easier.
+My practical takeaway: treat developer and pipeline credentials as incident-scope items. Revoke and rotate high-privilege tokens fast. Pause any automated dependency delivery that can reach build or deploy steps. Verify provenance for any job that creates transports or artifacts before you trust downstream systems.
 
-So the practical takeaway is simple and boring: make ingestion explicit. Pause unattended package updates, add manual gates for production, and keep a tightly controlled emergency channel for critical patches. Rotate and quarantine pipeline credentials immediately. Start checksum or signature verification for any imported artifact.
+[YOUR STORY: a short example from when an integration or build caused a surprise at go-live and what the immediate fix was]
 
-Treat this as an exercise in reducing implicit trust across your delivery chain. For the full checklist and who to mobilise first, see the newsletter.
+Read the full checklist in this week’s newsletter for owners and measurable verification steps.
 
 This week's full Take is in the newsletter: https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7527322632673988608

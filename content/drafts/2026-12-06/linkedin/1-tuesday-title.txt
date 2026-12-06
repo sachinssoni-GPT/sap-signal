@@ -1,3 +1,3 @@
-What to inspect after SAP's GitHub token breach
+What to check after SAP’s GitHub breach
 
-A practical, ordered checklist of systems, code and teams to triage after attackers altered SAP source code in GitHub.
+Walks your SAP landscape through the specific checks across developer access, CI/CD and provenance you must run now.

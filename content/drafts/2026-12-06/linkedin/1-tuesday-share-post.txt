@@ -1,5 +1,7 @@
-SAP’s GitHub token breach changed source code — here’s what to check first.
+A breached GitHub environment altered SAP source code.
 
-If attackers altered SAP-owned repositories, anything that automatically pulls SAP packages is your highest risk. I wrote a short, ordered checklist that starts with CI/CD and artifact stores, then widens to transports, ABAP repos, integration touchpoints and third parties. Pause automated supply updates for non-production, rotate CI/CD tokens, and start checksum verification on critical artifacts—those are the immediate, practical steps.
+The immediate risk isn't just stolen code—it's broken provenance and CI trust. If attackers used employee tokens to copy and change source, every repo, pipeline and runner that touches builds needs a checklist and an owner right now.
 
-This issue also covers operational trade-offs and who to mobilise across security, DevOps and platform teams. Also in this edition: SAP job cuts under AI restructuring, and UKISUG’s extended support update for ECC 6.
+In this week’s Take I walk through concrete, ordered checks: inventory tokens, rotate pipeline secrets, pause automated dependency merges, and verify build provenance. Each step has an owner and a measurable verification you can demand from your teams.
+
+Also in this issue: SAP preparing to cut at least 10,000 positions; UKISUG announces extended maintenance removing the 2027 cliff edge.
