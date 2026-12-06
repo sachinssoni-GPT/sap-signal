@@ -48,3 +48,9 @@ rows:
     kind: end_of_extended_maintenance
     source: https://sapinsider.org/blogs/what-erp-support-deadlines-actually-mean-for-companies/
     status: confirmed
+  - item: End of mainstream maintenance
+    product: SAP ECC 6.0 (EHP 6-8)
+    date: '2027-12-31'
+    kind: end_of_mainstream_maintenance
+    source: https://www.computerweekly.com/podcast/SAP-ECC-6-support-A-Computer-Weekly-Downtime-Upload-podcast
+    status: new
