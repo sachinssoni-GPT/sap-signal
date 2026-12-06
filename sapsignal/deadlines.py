@@ -93,6 +93,24 @@ def _date_stated(value: str, text: str) -> bool:
     return True
 
 
+_GENERIC = {"sap", "ehp", "business", "suite", "edition", "release", "version", "and", "the", "for", "on",
+            "of", "support", "maintenance", "erp", "s", "x"}
+
+
+def _product_tokens(text: str) -> set[str]:
+    words = re.findall(r"[a-z]+", (text or "").lower().replace("pi/po", "pipo").replace("process orchestration", "pipo"))
+    return {w for w in words if w not in _GENERIC and len(w) > 1}
+
+
+def same_row(a: dict, b: dict) -> bool:
+    """Same date and the same product (ignoring how it is spelt: 'SAP ECC 6.0 (EHP 6-8)' ==
+    'SAP ECC 6.0 / Business Suite 7')."""
+    if str(a.get("date")) != str(b.get("date")):
+        return False
+    ta, tb = _product_tokens(a.get("product", "")), _product_tokens(b.get("product", ""))
+    return bool(ta & tb)
+
+
 def verify(proposals: list[DeadlineProposal], reports: dict[str, VerificationReport], today: date,
            existing: list[dict]) -> tuple[list[dict], list[str]]:
     """Keep a proposal only if (1) its claim exists in a verified report, (2) the date is stated in that
@@ -120,7 +138,10 @@ def verify(proposals: list[DeadlineProposal], reports: dict[str, VerificationRep
         if d is None or d < today:
             notes.append(f"radar: dropped '{p.item}' ({p.date} is past or not a date)")
             continue
-        if (p.product.lower(), p.date) in seen or (p.item.lower(), p.date) in seen_items:
+        row = {"product": p.product, "date": p.date}
+        if (p.product.lower(), p.date) in seen or (p.item.lower(), p.date) in seen_items \
+                or any(same_row(row, r) for r in existing + kept):
+            notes.append(f"radar: skipped '{p.item}' (already on the Radar for {p.date})")
             continue
         seen.add((p.product.lower(), p.date))
         kept.append({"item": p.item.strip(), "product": p.product.strip(), "date": p.date, "kind": p.kind,
@@ -133,7 +154,8 @@ def merge(new_rows: list[dict], p: Path | None = None) -> int:
     p = p or path()
     rows = load(p)
     have = {(r.get("product", "").lower(), str(r["date"])) for r in rows}
-    add = [r for r in new_rows if (r.get("product", "").lower(), str(r["date"])) not in have]
+    add = [r for r in new_rows if (r.get("product", "").lower(), str(r["date"])) not in have
+           and not any(same_row(r, x) for x in rows)]
     if not add:
         return 0
     text = p.read_text(encoding="utf-8") if p.exists() else "rows:\n"

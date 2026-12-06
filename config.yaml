@@ -182,6 +182,7 @@ verification:
 # the rest listed in the approval email) and OCR of every image compared with the words it should show.
 qa:
   proofread: true
+  fact_check: true                   # check attribution ("SAP says" vs a media report), numbers and dates against the sources
   ocr_images: true
   block_approval_on_errors: true     # Approve refuses while a blocking QA error remains (Regenerate or fix)
 

@@ -120,6 +120,7 @@ Links expire in {get_config().get('approval', {}).get('link_ttl_hours', 72)}h.</
                        + (" <i>(vendor source)</i>" if s.vendor_only else "") for s in ed.stories)
            + f"\n\nAuthenticity: all {len(ed.stories)} stories matched word for word on their source pages"
            + "".join(f"\n{html.escape(w)}" for w in ed.warnings if w.startswith("authenticity:"))
+           + "".join(f"\n{html.escape(w)}" for w in ed.warnings if w.startswith("FACT CHECK"))
            + (f"\n\nRadar: {len(ed.deadlines_new)} new dated row(s)" if ed.deadlines_new else "")
            + ("\nThursday post needs your story." if t["story_needs_input"] else "")
            + (f"\n{len(ed.warnings)} warning(s)." if ed.warnings else "") + "\n\nFull draft is in your email.")

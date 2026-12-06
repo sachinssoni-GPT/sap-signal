@@ -266,3 +266,15 @@ class ProofIssue(BaseModel):
 
 class ProofReport(BaseModel):
     issues: list[ProofIssue] = Field(default_factory=list)
+
+
+class FactIssue(BaseModel):
+    field: str = Field(description="The field id exactly as given, e.g. take.section1.body")
+    quote: str = Field(description="The exact faulty text copied from that field, max 40 words")
+    fix: str = Field(description="Corrected replacement for that quote only, faithful to the sources")
+    kind: Literal["misattribution", "overstated", "wrong_number", "unsupported"]
+    reason: str = ""
+
+
+class FactReport(BaseModel):
+    issues: list[FactIssue] = Field(default_factory=list)

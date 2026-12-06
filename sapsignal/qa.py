@@ -2,6 +2,10 @@
 
   proofread(ed)   copy-editor pass (LLM) over every reader-facing string. Small, exact fixes are applied
                   automatically (missing spaces, typos, doubled words); anything else is reported.
+  fact_check()    fact-checker pass (LLM) of every reader-facing string against the source quotes and the
+                  known SAP dates: misattribution ("SAP says" for a media report), reported claims stated as
+                  confirmed, wrong numbers/durations, unsupported specifics. Fixes are applied and listed;
+                  anything that can't be fixed in place is BLOCKING.
   check_text()    deterministic checks: odd unicode, doubled words, words joined across punctuation.
   check_images()  every cover/slide is read back with OCR and compared with the words it should show:
                   two words read as one ("maximumseverity") or missing words are reported.
@@ -78,6 +82,60 @@ def proofread(ed: Edition) -> tuple[Edition, list[str]]:
         elif it.quote and it.quote in text:
             notes.append(f"QA check ({it.kind}) in {it.field}: '{it.quote}' -> suggested '{it.fix}'"
                          + (f" ({it.note})" if it.note else ""))
+    return ed, notes
+
+
+# ------------------------------------------------------------------ fact check
+def evidence_text(ed: Edition, reports: dict) -> str:
+    """Every verified source quote in this issue, grouped by story, with who said it."""
+    blocks = []
+    keys = [s.candidate_id for s in ed.stories] + (["_take"] if "_take" in reports else [])
+    for k in keys:
+        rep = reports.get(k)
+        if rep is None:
+            continue
+        lines = []
+        for c in rep.claims:
+            for e in rep.evidence:
+                if e.claim_id == c.id and e.quote_verified and e.stance == "supports":
+                    who = f" (origin: {e.origin})" if e.origin else ""
+                    lines.append(f'  [{c.id}] "{e.quote}"{who}')
+        if lines:
+            blocks.append(f"{'TAKE' if k == '_take' else 'STORY ' + k}:\n" + "\n".join(lines))
+    return "\n\n".join(blocks)
+
+
+def _fixable(quote: str, fix: str) -> bool:
+    return bool(quote.strip()) and 0 < len(fix.strip()) <= 3 * len(quote) + 120
+
+
+def fact_check(ed: Edition, reports: dict) -> tuple[Edition, list[str]]:
+    """Check every reader-facing string against the source quotes. Returns (edition, notes)."""
+    notes: list[str] = []
+    if not _cfg().get("fact_check", True) or not os.environ.get("OPENAI_API_KEY"):
+        return ed, notes
+    fields = _fields(ed)
+    from .agents import crews
+    try:
+        report = crews.run_fact_check({k: getattr(o, a) for k, (o, a) in fields.items()},
+                                      evidence_text(ed, reports), crews.reference_facts())
+    except Exception as exc:
+        notes.append(f"BLOCKING: fact check could not run ({type(exc).__name__}); check attribution and "
+                     "numbers by hand or regenerate")
+        return ed, notes
+    for it in report.issues:
+        target = fields.get(it.field)
+        if target is None:
+            continue
+        owner, attr = target
+        text = getattr(owner, attr) or ""
+        why = f" ({it.reason})" if it.reason else ""
+        if text.count(it.quote) == 1 and _fixable(it.quote, it.fix):
+            setattr(owner, attr, text.replace(it.quote, normalize(it.fix)))
+            notes.append(f"FACT CHECK fixed ({it.kind}) in {it.field}: '{it.quote}' -> '{it.fix}'{why}")
+        elif it.quote and it.quote in text:
+            notes.append(f"BLOCKING: fact check ({it.kind}) in {it.field}: '{it.quote}' -> suggested "
+                         f"'{it.fix}'{why}")
     return ed, notes
 
 
