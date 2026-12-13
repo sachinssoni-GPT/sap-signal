@@ -79,15 +79,19 @@ privacy:
 # ---------------------------------------------------------------------------------------------
 
 models:
-  triage: gpt-5-mini
-  briefer: gpt-5-mini
-  planner: gpt-5-mini
-  analyst: gpt-5-mini       # writes the Architect's Take
-  challenger: gpt-5-nano    # second reader on the Take
-  extractor: gpt-5-nano     # deep verification of the lead story + Deadline Radar extraction
-  verifier: gpt-5-mini
-  social: gpt-5-mini        # LinkedIn posts in your voice
-  fallback: gpt-4o-mini
+  # gpt-5 / gpt-5-mini / gpt-5-nano were shut down by OpenAI on 11 Dec 2026. Replacements per OpenAI:
+  # gpt-6.1-terra (mid tier) and gpt-6-luna (light). Same models as Undercurrent.
+  triage: gpt-6.1-terra
+  briefer: gpt-6.1-terra
+  planner: gpt-6.1-terra
+  analyst: gpt-6.1-terra    # writes the Architect's Take
+  challenger: gpt-6-luna    # second reader on the Take
+  extractor: gpt-6-luna     # deep verification of the lead story + Deadline Radar extraction
+  verifier: gpt-6.1-terra
+  social: gpt-6.1-terra     # LinkedIn posts in your voice
+  # If a model is retired or missing, every later call in the run moves down this list (and the draft
+  # says so). Keep at least one model from a different generation here.
+  fallback: [gpt-5.6-terra, gpt-4.1-mini]
   reasoning_effort:
     default: low
     analyst: medium
@@ -227,6 +231,7 @@ sources:   # domain -> tier. Unlisted domains are "unknown" and cannot establish
     - dsag.de
     - asug.com
     - ukisug.co.uk
+    - sapusers.org
     - sec.gov
   tier1_press:
     - reuters.com
@@ -236,6 +241,7 @@ sources:   # domain -> tier. Unlisted domains are "unknown" and cannot establish
     - wsj.com
     - cnbc.com
     - handelsblatt.com
+    - spiegel.de
   trade_press:
     - theregister.com
     - diginomica.com
@@ -252,6 +258,14 @@ sources:   # domain -> tier. Unlisted domains are "unknown" and cannot establish
     - techcrunch.com
     - venturebeat.com
     - e3mag.com
+    - bleepingcomputer.com
+    - securityweek.com
+    - cybersecuritydive.com
+    - ciodive.com
+    - darkreading.com
+    - heise.de
+    - techzine.eu
+    - theinformation.com
   research_institution:
     - gartner.com
     - forrester.com

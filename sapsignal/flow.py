@@ -41,20 +41,30 @@ _BILLING = ("insufficient_quota", "credit_balance_exhausted", "invalid_api_key")
 
 
 def with_model_fallback(fn, *args, diag: list | None = None, **kwargs):
-    """Call an LLM step; if it fails for a reason other than billing/keys, retry once with every role on
-    the backup model (config `models.fallback`)."""
+    """Call an LLM step; if the model is retired/missing, mark it so every later call (in any thread) uses
+    the next model in `models.fallback`, and retry. Other failures (not billing/keys) also get one retry
+    with every role moved to the first fallback model."""
     import os
+    from .agents import llm
     try:
         return fn(*args, **kwargs)
     except Exception as exc:
         if any(b in str(exc) for b in _BILLING):
             raise
-        backup = (get_config().get("models", {}) or {}).get("fallback", "gpt-4o-mini")
+        name = getattr(fn, "__name__", "step")
+        if llm.model_gone(exc):
+            gone = llm.model_in(exc)
+            nxt = llm.mark_gone(gone) if gone else llm.fallbacks()[0]
+            if diag is not None:
+                diag.append(f"model retired: {gone or 'unknown'} is no longer available; using {nxt} "
+                            f"(update models in config.yaml)")
+            return fn(*args, **kwargs)
+        backup = llm.fallbacks()[0].split("/", 1)[-1]
         roles = [r for r in get_config().get("models", {}) if not r.startswith(("temperature", "reasoning",
                                                                                    "request_", "max_", "fallback"))]
         saved = {r: os.environ.get(f"MODEL_{r.upper()}") for r in roles}
         if diag is not None:
-            diag.append(f"{getattr(fn, '__name__', 'step')} failed ({type(exc).__name__}); retrying on {backup}")
+            diag.append(f"{name} failed ({type(exc).__name__}); retrying on {backup}")
         try:
             for r in roles:
                 os.environ[f"MODEL_{r.upper()}"] = backup
@@ -322,7 +332,17 @@ class WeeklyIssueFlow(Flow[IssueState]):
         feedback = ""
         try:
             for _ in range(2):
-                brief = crews.run_story_brief(cand_view, page.text[:9000], final, also, feedback)
+                try:
+                    brief = crews.run_story_brief(cand_view, page.text[:9000], final, also, feedback)
+                except Exception as exc:              # retired model: switch every later call, retry this one
+                    from .agents import llm
+                    if not llm.model_gone(exc):
+                        raise
+                    gone = llm.model_in(exc)
+                    nxt = llm.mark_gone(gone) if gone else llm.fallbacks()[0]
+                    out["diag"].append(f"model retired: {gone} is no longer available; using {nxt} "
+                                       f"(update models in config.yaml)")
+                    brief = crews.run_story_brief(cand_view, page.text[:9000], final, also, feedback)
                 report, dropped = br.light_report(cand_view, url, page, brief)
                 problems = br.brief_problems(brief, report, dropped)
                 if not problems:

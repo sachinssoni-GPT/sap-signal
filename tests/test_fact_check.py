@@ -95,3 +95,17 @@ def test_radar_treats_differently_spelt_products_as_one_row():
                           quote="mainstream support ends 31 December 2027")],
         {"E1": rep}, date(2026, 12, 6), existing)
     assert rows == [] and any("already on the Radar" in n for n in notes)
+
+
+def test_retired_model_moves_every_later_call_to_the_fallback():
+    from sapsignal.agents import llm
+    exc = ValueError("Model gpt-6.1-terra not found: Error code: 404 - The model `gpt-6.1-terra` has been "
+                     "deprecated")
+    assert llm.model_gone(exc) and llm.model_in(exc) == "gpt-6.1-terra"
+    assert not llm.model_gone(TimeoutError("read timed out"))
+    nxt = llm.mark_gone("gpt-6.1-terra")
+    try:
+        assert nxt == llm.fallbacks()[0]
+        assert llm._resolve_model("briefer") == nxt
+    finally:
+        llm._GONE.clear()
