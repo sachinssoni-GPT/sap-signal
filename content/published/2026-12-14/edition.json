@@ -185,5 +185,5 @@
     "FACT CHECK fixed (unsupported) in linkedin.story_post: 'That is one of the lessons I take from working in SAP architecture: the plan is only as useful as the assumptions behind it.' -> 'That is one of the lessons I take from migration planning: the plan is only as useful as the assumptions behind it.' (No source quote establishes that the author works in SAP architecture.)",
     "thin issue: only 2 items could be read and checked"
   ],
-  "status": "draft"
+  "status": "published"
 }
