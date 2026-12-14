@@ -1,0 +1,133 @@
+{
+  "candidate_id": "E3",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "SAP announced 38 new and updated security notes and advisories addressing 61 vulnerabilities.",
+      "central": true,
+      "claim_type": "general"
+    },
+    {
+      "id": "C2",
+      "text": "Eight notes and advisories address critical vulnerabilities, including two with a CVSS score of 10.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C3",
+      "text": "The two CVSS 10 vulnerabilities affect Commerce Cloud yForms and BTP Kyma Runtime API Gateway and can permit unauthenticated access under the described conditions.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C4",
+      "text": "Onapsis says the Commerce Cloud certificate-validation exposure applies to instances predating 29 October 2026 and recommends building and deploying a new application version.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C5",
+      "text": "The patches were released on SAP’s December 2026 security patch day.",
+      "central": false,
+      "claim_type": "general"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "C1",
+      "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+      "quote": "Enterprise software maker SAP on Tuesday announced the release of 38 new and updated security notes and advisories that resolve 61 vulnerabilities across its products.",
+      "origin": "securityweek.com",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+      "retrieved_at": "2026-12-14T10:58:11+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C2",
+      "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+      "quote": "Eight of the notes and advisories address critical-severity vulnerabilities, including two that have a CVSS score of 10.",
+      "origin": "securityweek.com",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+      "retrieved_at": "2026-12-14T10:58:11+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C3",
+      "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+      "quote": "If specific modules are enabled and the component is externally accessible, the bug can be exploited without authentication.\nThe latter is CVE-2026-120164, an authorization bypass in SAP BTP Kyma Runtime (API Gateway), where overlapping permissive and restrictive API rules lead to unauthenticated access to a protected route.",
+      "origin": "securityweek.com",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+      "retrieved_at": "2026-12-14T10:58:11+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C4",
+      "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+      "quote": "The exposure applies to instances predating 29 October 2026, and the patched subcomponents remove the affected certificates from their trust stores. Build and deploy a new application version to consume the patched services",
+      "origin": "securityweek.com",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+      "retrieved_at": "2026-12-14T10:58:11+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C5",
+      "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+      "quote": "The last critical vulnerability patched on SAP’s December 2026 security patch day is CVE-2026-120161 (CVSS score of 9.0), a memory corruption issue in Web Dispatcher (Extended Passport (EPP) Processing).",
+      "origin": "securityweek.com",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+      "retrieved_at": "2026-12-14T10:58:11+00:00",
+      "quote_verified": true
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    }
+  ],
+  "summary": "Read at securityweek.com; 5 claim(s) matched verbatim.",
+  "narrative_assessment": {
+    "source_perspectives": [],
+    "official_positions": [],
+    "competing_interpretations": [],
+    "independently_verified_facts": [],
+    "disputed_claims": [],
+    "propaganda_or_messaging_indicators": []
+  }
+}

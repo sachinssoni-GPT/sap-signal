@@ -1,0 +1,9 @@
+A maintenance date is a planning input, not a migration plan.
+
+This week’s carousel brings together the Deadline Radar and five things to consider, including SAP’s Palantir migration offering and the December security patches.
+
+The dates matter, but so do the dependencies behind them: data readiness, integration, validation and the work needed to make a decision.
+
+Save it for your next planning discussion.
+
+The full issue: https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7527322632673988608

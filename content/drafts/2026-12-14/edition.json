@@ -1,0 +1,189 @@
+{
+  "edition_date": "2026-12-14",
+  "edition_id": "2026-12-14",
+  "issue_no": 5,
+  "run_id": "20261214-105744",
+  "title": "When to Test Palantir Against Your SAP Migration Plan",
+  "description": "The decision is not whether AI belongs in migration, but whether this offering improves your programme enough to justify its cost and operational effort.",
+  "lead_id": "E187",
+  "stories": [
+    {
+      "rank": 1,
+      "candidate_id": "E187",
+      "headline": "SAP makes Palantir data migration offering generally available",
+      "summary": "SAP says Data Migration Acceleration by Palantir is generally available as an SAP Solution Extension and on SAP Store. The offering targets large, complex migrations involving SAP cloud solutions and combines Palantir’s AIP with SAP Data Accelerator for access to SAP system data.",
+      "why_it_matters": "SAP teams planning complex cloud migrations have another option to assess for their migration roadmap and budget.",
+      "confidence": "developing",
+      "score": 72.0,
+      "sources": [
+        {
+          "origin": "SAP",
+          "url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+          "tier": "primary",
+          "perspective": "unclassified"
+        }
+      ],
+      "section": "ecc_exit",
+      "vendor_only": false,
+      "also_reported": [],
+      "checked_claims": 4,
+      "authenticity": "read from SAP; 4 claims matched word for word"
+    },
+    {
+      "rank": 2,
+      "candidate_id": "E3",
+      "headline": "SAP announces December security notes and advisories addressing 61 vulnerabilities across its products",
+      "summary": "SAP announced 38 new and updated security notes and advisories addressing 61 vulnerabilities on its December 2026 patch day. Eight address critical flaws, including two rated 10 on the CVSS severity scale. The quoted report identifies an unauthenticated authorization bypass in BTP Kyma Runtime’s API Gateway under specified conditions.",
+      "why_it_matters": "SAP teams should prioritize checking exposure and patch deployment across affected products.",
+      "confidence": "high",
+      "score": 98.0,
+      "sources": [
+        {
+          "origin": "securityweek.com",
+          "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+          "tier": "trade_press",
+          "perspective": "unclassified"
+        }
+      ],
+      "section": "ecosystem",
+      "vendor_only": false,
+      "also_reported": [
+        {
+          "origin": "mlq.ai",
+          "url": "",
+          "tier": "unknown",
+          "perspective": "unclassified"
+        },
+        {
+          "origin": "rescana.com",
+          "url": "",
+          "tier": "unknown",
+          "perspective": "unclassified"
+        },
+        {
+          "origin": "sqmagazine.co.uk",
+          "url": "",
+          "tier": "unknown",
+          "perspective": "unclassified"
+        },
+        {
+          "origin": "meteoraweb.com",
+          "url": "",
+          "tier": "unknown",
+          "perspective": "unclassified"
+        }
+      ],
+      "checked_claims": 5,
+      "authenticity": "read from securityweek.com; 5 claims matched word for word; also carried by 4 other outlet(s)"
+    }
+  ],
+  "take": {
+    "format": "decision_guide",
+    "title": "When to Test Palantir Against Your SAP Migration Plan",
+    "dek": "The decision is not whether AI belongs in migration, but whether this offering improves your programme enough to justify its cost and operational effort.",
+    "sections": [
+      {
+        "heading": "Start with the migration plan on the table",
+        "body": "The programme team is reviewing its migration plan. The tools are listed, the delivery partner has an estimate, and someone asks whether a new offering should change the approach.\n\nSAP says SAP Data Migration Acceleration by Palantir is generally available as an SAP Solution Extension and is available on SAP Store. [C1] [C4] SAP says the release follows the intent announced with Palantir at SAP Sapphire in May to bring Palantir AIP for data migration scenarios to SAP customers under SAP Solution Extensions. [C5]\n\nSAP says the offering combines Palantir’s AIP with SAP Data Accelerator, an SAP-managed solution that enables more secure access to data from SAP systems. [C2] It is designed, SAP says, for large, complex data migrations involving SAP cloud solutions, where landscape scale, fragmentation or complexity calls for advanced AI-enabled analysis, planning and orchestration. [C3]\n\nSAP also claims the offering helps customers on the RISE with SAP journey compress transformation cycles, reduce migration costs and achieve very high validation accuracy. [C6] These are unquantified SAP claims: the material supplied does not quantify the savings or define the validation-accuracy measure. I would treat them as reasons to evaluate the offering, not as a business case for buying it."
+      },
+      {
+        "heading": "Choose between staying put, testing and adopting",
+        "body": "If the existing approach has a credible baseline, manageable data issues and enough time for testing and reconciliation, I would stay with it. By credible baseline, I mean recorded effort, elapsed time, exceptions and reconciliation results for representative work—not just an estimate. The advantage is avoiding another commercial commitment and another tool to introduce. The risk is overlooking an approach that could improve a difficult part of the migration. I would still ask the SI to show where its estimate is most exposed to data complexity.\n\nIf the migration involves SAP cloud solutions and the team cannot confidently estimate the effort to analyse, map or validate fragmented data, I would evaluate Palantir through a bounded pilot. Pick a representative data set and a difficult mapping or validation problem. Before testing, agree the baseline and the improvement threshold that would justify the additional cost and effort. Run the same scope through the existing approach and compare elapsed time, staff effort, exceptions and reconciliation results.\n\nA pilot has a cost: commercial charges, data preparation, access reviews and time from business owners and technical staff. It can also expose sensitive data, so I would agree the permitted data, access controls and handling with the relevant owners before starting. The point is to spend enough to make a decision, not to run a second migration programme.\n\nI would consider adoption only if the pilot meets the agreed threshold on work that matters to the critical path or to migration quality. Even then, I would price the full scope: software and service charges, implementation, integration, training, validation and ongoing support. A cheaper analysis step is not a cheaper migration if it creates more review or rework later."
+      },
+      {
+        "heading": "Make validation and accountability the decision gates",
+        "body": "I would ask SAP, Palantir and the SI to explain exactly what each result represents: a proposed mapping, a validated record or a recommendation requiring human review. Then I would agree who resolves exceptions and who signs off the migrated data. An impressive accuracy figure is of limited use without its denominator, test method and treatment of exceptions.\n\nFor the pilot, I would ask what source data the offering needs to analyse and validate the selected scope, who can access it, and how it will be handled. I would also agree who owns the resulting mappings, other outputs and configurations, and whether the team can retain and use them if the programme stops using the offering. Those answers belong alongside the price, not in a later security review.\n\nMy choice is conditional: keep the current approach when it is demonstrably fit; pilot where complexity creates uncertainty; adopt only when comparable evidence justifies the extra cost and dependency. I would change my mind if a representative test showed the incumbent approach was slower or less reliable than its plan suggests—or that the new offering added effort without improving the outcome."
+      }
+    ],
+    "watch": [
+      "The programme’s decision on a representative pilot scope, baseline and success threshold.",
+      "Commercial terms, pilot data-access requirements and arrangements for retaining outputs and configurations.",
+      "Pilot reconciliation results, including exceptions and the effort needed to resolve them."
+    ],
+    "social_post": "Would I add Palantir to an SAP migration? Only after a bounded comparison shows where it improves cost, effort or validation—not just a vendor demo.",
+    "seo_description": "How SAP leaders can compare Palantir’s migration offering with an existing approach, using pilot evidence, full costs and validation risk.",
+    "slug": "sap-palantir-migration-offering-decision"
+  },
+  "take_ids": [
+    "E187"
+  ],
+  "take_from_notes": false,
+  "intro": "SAP’s Palantir migration offering is generally available, giving leaders of complex SAP cloud migrations another option to assess.",
+  "linkedin": {
+    "share_post": "A faster migration tool is not automatically a faster migration.\n\nSAP’s Palantir data migration offering is generally available. For leaders managing complex SAP cloud migrations, it is another option to assess—not a business case on its own.\n\nI would start with the existing plan. If the team has a credible baseline and manageable data issues, there may be no reason to add another tool. Where mapping or validation effort is uncertain, a bounded pilot could be worthwhile.\n\nCompare the same scope on elapsed time, staff effort, exceptions and reconciliation. Then include access reviews, human validation, integration and support in the cost. A quicker analysis step can still create more work downstream.\n\nAlso in this issue: SAP’s December security patches and the maintenance deadline radar.",
+    "story_post": "A migration estimate can look reassuring until you ask how much of the data has actually been understood.\n\nThat is one of the lessons I take from migration planning: the plan is only as useful as the assumptions behind it.\n\nA tool may speed up analysis or propose mappings. That can be valuable. But someone still needs to understand the source data, resolve exceptions and sign off what reaches the target system.\n\nThe question is not simply whether AI can help. It is whether it improves the migration enough to justify the additional cost, access and operational effort.\n\nFor a difficult data set, I would set up a bounded comparison before changing the plan:\n\n• Pick a representative mapping or validation problem.\n• Record the current approach’s time, effort, exceptions and reconciliation results.\n• Agree what improvement would justify the new tool.\n• Compare both approaches on the same scope, including human review and rework.\n\nI would also ask who owns the mappings and outputs if the programme stops using the tool.\n\nIf the existing approach is demonstrably fit, I would stay with it. If a representative test shows it is slower or less reliable than expected, I would reconsider.\n\nThe full Take is in this week’s newsletter.",
+    "story_needs_input": false,
+    "carousel_caption": "A maintenance date is a planning input, not a migration plan.\n\nThis week’s carousel brings together the Deadline Radar and five things to consider, including SAP’s Palantir migration offering and the December security patches.\n\nThe dates matter, but so do the dependencies behind them: data readiness, integration, validation and the work needed to make a decision.\n\nSave it for your next planning discussion.",
+    "carousel_title": "SAP Deadlines and Five Things to Know"
+  },
+  "deadlines_new": [],
+  "quality": {
+    "verdict": "pass",
+    "checks": [
+      {
+        "name": "citations_reference_real_claims",
+        "passed": true,
+        "severity": "block",
+        "detail": "unknown claim ids: []"
+      },
+      {
+        "name": "cites_evidence",
+        "passed": true,
+        "severity": "block",
+        "detail": "the piece cites no verified claim"
+      },
+      {
+        "name": "no_banned_terms",
+        "passed": true,
+        "severity": "block",
+        "detail": "contains banned term(s): []"
+      },
+      {
+        "name": "word_count_in_range",
+        "passed": true,
+        "severity": "info",
+        "detail": "671 words (aim 400-650)"
+      },
+      {
+        "name": "has_sections",
+        "passed": true,
+        "severity": "info",
+        "detail": "3 sections"
+      },
+      {
+        "name": "headings_are_specific",
+        "passed": true,
+        "severity": "info",
+        "detail": "stock headings: []"
+      },
+      {
+        "name": "no_generic_phrases",
+        "passed": true,
+        "severity": "info",
+        "detail": "found: []"
+      },
+      {
+        "name": "no_dated_forecasts",
+        "passed": true,
+        "severity": "info",
+        "detail": "contains odds or 'check me on' language"
+      },
+      {
+        "name": "title_length",
+        "passed": true,
+        "severity": "info",
+        "detail": "9 words"
+      }
+    ],
+    "issues": [],
+    "feedback": ""
+  },
+  "warnings": [
+    "FACT CHECK fixed (unsupported) in story.E3.headline: 'SAP releases December patches for 61 vulnerabilities across its products' -> 'SAP announces December security notes and advisories addressing 61 vulnerabilities across its products' (SecurityWeek’s quoted wording says SAP announced the release of security notes and advisories that resolve 61 vulnerabilities; it does not say SAP released patches.)",
+    "FACT CHECK fixed (unsupported) in story.E3.summary: 'Those two affect Commerce Cloud yForms and BTP Kyma Runtime’s API Gateway, where specified conditions can permit unauthenticated access.' -> 'The quoted report identifies an unauthenticated authorization bypass in BTP Kyma Runtime’s API Gateway under specified conditions.' (SecurityWeek’s quote identifies the Kyma Runtime vulnerability and its conditions, but does not identify either CVSS-10 vulnerability as affecting Commerce Cloud yForms.)",
+    "FACT CHECK fixed (unsupported) in story.E3.why_it_matters: 'SAP teams should prioritize checking exposure and patch deployment across affected products, including the Commerce Cloud application rebuild recommended by Onapsis.' -> 'SAP teams should prioritize checking exposure and patch deployment across affected products.' (SecurityWeek’s quote says to build and deploy a new application version to consume patched services; none of the source quotes names Commerce Cloud or attributes a rebuild recommendation to Onapsis.)",
+    "FACT CHECK fixed (unsupported) in linkedin.story_post: 'That is one of the lessons I take from working in SAP architecture: the plan is only as useful as the assumptions behind it.' -> 'That is one of the lessons I take from migration planning: the plan is only as useful as the assumptions behind it.' (No source quote establishes that the author works in SAP architecture.)",
+    "thin issue: only 2 items could be read and checked"
+  ],
+  "status": "draft"
+}

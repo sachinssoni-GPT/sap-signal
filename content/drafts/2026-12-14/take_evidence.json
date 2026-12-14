@@ -1,0 +1,168 @@
+{
+  "candidate_id": "E187",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "SAP says SAP Data Migration Acceleration by Palantir is generally available as one of its SAP Solution Extensions.",
+      "central": true,
+      "claim_type": "official_statement"
+    },
+    {
+      "id": "C2",
+      "text": "SAP says the offering combines Palantir’s AIP with SAP Data Accelerator, an SAP-managed solution that enables more secure access to data from SAP systems.",
+      "central": true,
+      "claim_type": "official_statement"
+    },
+    {
+      "id": "C3",
+      "text": "SAP says the offering is designed for large, complex data migration scenarios involving SAP cloud solutions where the scale, fragmentation, or complexity of the customer landscape requires advanced AI-enabled analysis, planning, and orchestration.",
+      "central": false,
+      "claim_type": "official_statement"
+    },
+    {
+      "id": "C4",
+      "text": "SAP says SAP Data Migration Acceleration by Palantir is now available on SAP Store.",
+      "central": false,
+      "claim_type": "official_statement"
+    },
+    {
+      "id": "C5",
+      "text": "SAP says that at SAP Sapphire in May, Palantir and SAP announced their intent to bring Palantir AIP for data migration scenarios to SAP customers under SAP Solution Extensions.",
+      "central": false,
+      "claim_type": "official_statement"
+    },
+    {
+      "id": "C6",
+      "text": "SAP says SAP Data Migration Acceleration helps customers on the RISE with SAP journey compress transformation cycles, reduce migration costs, and achieve very high validation accuracy.",
+      "central": false,
+      "claim_type": "official_statement"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "C1",
+      "url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+      "quote": "Today, we’re taking the next step in that partnership with the general availability of SAP Data Migration Acceleration by Palantir as one of our SAP Solution Extensions.",
+      "origin": "SAP News Center announcement by SAP executive Jan Gilg",
+      "stance": "supports",
+      "source_tier": "primary",
+      "source_perspective": "sap_official",
+      "resolved_url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+      "retrieved_at": "2026-12-14T10:58:01+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C2",
+      "url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+      "quote": "It combines Palantir’s AIP with SAP Data Accelerator, an SAP-managed solution that enables more secure access to data from SAP systems.",
+      "origin": "SAP News Center announcement by SAP executive Jan Gilg",
+      "stance": "supports",
+      "source_tier": "primary",
+      "source_perspective": "sap_official",
+      "resolved_url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+      "retrieved_at": "2026-12-14T10:58:01+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C3",
+      "url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+      "quote": "The offering is designed specifically for large, complex data migration scenarios involving cloud solutions from SAP where the scale, fragmentation, or complexity of the customer landscape requires advanced AI-enabled analysis, planning, and orchestration.",
+      "origin": "SAP News Center announcement by SAP executive Jan Gilg",
+      "stance": "supports",
+      "source_tier": "primary",
+      "source_perspective": "sap_official",
+      "resolved_url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+      "retrieved_at": "2026-12-14T10:58:01+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C4",
+      "url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+      "quote": "SAP Data Migration Acceleration by Palantir is now available on SAP Store.",
+      "origin": "SAP News Center announcement by SAP executive Jan Gilg",
+      "stance": "supports",
+      "source_tier": "primary",
+      "source_perspective": "sap_official",
+      "resolved_url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+      "retrieved_at": "2026-12-14T10:58:01+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C5",
+      "url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+      "quote": "The general availability milestone builds on the joint road map Palantir and SAP outlined at SAP Sapphire in May, when we announced our intent to bring Palantir AIP for data migration scenarios to SAP customers under SAP Solution Extensions.",
+      "origin": "SAP News Center announcement by SAP executive Jan Gilg",
+      "stance": "supports",
+      "source_tier": "primary",
+      "source_perspective": "sap_official",
+      "resolved_url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+      "retrieved_at": "2026-12-14T10:58:01+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C5",
+      "url": "https://news.sap.com/2026/05/sap-palantir-enhance-partnership-ai-supported-data-migration-tooling/",
+      "quote": "The SAP Solution Extension is planned to be generally available to SAP customers in Q3 2026.",
+      "origin": "SAP May 2026 announcement of the SAP–Palantir partnership expansion",
+      "stance": "supports",
+      "source_tier": "primary",
+      "source_perspective": "sap_official",
+      "resolved_url": "https://news.sap.com/2026/05/sap-palantir-enhance-partnership-ai-supported-data-migration-tooling/",
+      "retrieved_at": "2026-12-14T10:58:31+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C6",
+      "url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+      "quote": "SAP Data Migration Acceleration helps customers of the RISE with SAP journey compress transformation cycles, reduce migration costs, and achieve very high validation accuracy.",
+      "origin": "SAP News Center announcement by SAP executive Jan Gilg",
+      "stance": "supports",
+      "source_tier": "primary",
+      "source_perspective": "sap_official",
+      "resolved_url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/",
+      "retrieved_at": "2026-12-14T10:58:01+00:00",
+      "quote_verified": true
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "verdict": "supported",
+      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "supported",
+      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "supported",
+      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "supported",
+      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "supported",
+      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+    },
+    {
+      "claim_id": "C6",
+      "verdict": "supported",
+      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+    }
+  ],
+  "summary": "combined ledger",
+  "narrative_assessment": {
+    "source_perspectives": [],
+    "official_positions": [],
+    "competing_interpretations": [],
+    "independently_verified_facts": [],
+    "disputed_claims": [],
+    "propaganda_or_messaging_indicators": []
+  }
+}

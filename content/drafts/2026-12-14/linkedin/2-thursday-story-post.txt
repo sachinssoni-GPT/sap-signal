@@ -1,0 +1,22 @@
+A migration estimate can look reassuring until you ask how much of the data has actually been understood.
+
+That is one of the lessons I take from migration planning: the plan is only as useful as the assumptions behind it.
+
+A tool may speed up analysis or propose mappings. That can be valuable. But someone still needs to understand the source data, resolve exceptions and sign off what reaches the target system.
+
+The question is not simply whether AI can help. It is whether it improves the migration enough to justify the additional cost, access and operational effort.
+
+For a difficult data set, I would set up a bounded comparison before changing the plan:
+
+• Pick a representative mapping or validation problem.
+• Record the current approach’s time, effort, exceptions and reconciliation results.
+• Agree what improvement would justify the new tool.
+• Compare both approaches on the same scope, including human review and rework.
+
+I would also ask who owns the mappings and outputs if the programme stops using the tool.
+
+If the existing approach is demonstrably fit, I would stay with it. If a representative test shows it is slower or less reliable than expected, I would reconsider.
+
+The full Take is in this week’s newsletter.
+
+This week's full Take is in the newsletter: https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7527322632673988608

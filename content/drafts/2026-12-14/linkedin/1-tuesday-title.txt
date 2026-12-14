@@ -1,0 +1,3 @@
+When to Test Palantir Against Your SAP Migration Plan
+
+The decision is not whether AI belongs in migration, but whether this offering improves your programme enough to justify its cost and operational effort.
