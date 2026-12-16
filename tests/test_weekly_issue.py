@@ -137,7 +137,7 @@ def test_a_full_week_produces_the_linkedin_kit_and_a_verified_radar(world):
     assert ed["deadlines_new"][0]["source"] == "https://news.sap.com/2026/x"
     issue = (folder / "issue.md").read_text()
     assert "## This week's Signal" in issue and "## The Architect's Take" in issue and "## Deadline Radar" in issue
-    assert "[C1]" not in issue and "[1]" in issue                         # citations renumbered for LinkedIn
+    assert "[C1]" not in issue and "[1]" not in issue and "## Sources for the Take" in issue
     assert "Views expressed are my own and do not represent my employer." in issue
     assert "**NEW**" in issue and "Mainstream maintenance ends for ECC 6.0" in issue
     li = folder / "linkedin"
