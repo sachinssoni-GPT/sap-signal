@@ -20,11 +20,11 @@ Source: [SAP](https://news.sap.com/2026/12/sap-data-migration-acceleration-by-pa
 
 The programme team is reviewing its migration plan. The tools are listed, the delivery partner has an estimate, and someone asks whether a new offering should change the approach.
 
-SAP says SAP Data Migration Acceleration by Palantir is generally available as an SAP Solution Extension and is available on SAP Store. [1] [4] SAP says the release follows the intent announced with Palantir at SAP Sapphire in May to bring Palantir AIP for data migration scenarios to SAP customers under SAP Solution Extensions. [5]
+SAP says SAP Data Migration Acceleration by Palantir is generally available as an SAP Solution Extension and is available on SAP Store. SAP says the release follows the intent announced with Palantir at SAP Sapphire in May to bring Palantir AIP for data migration scenarios to SAP customers under SAP Solution Extensions.
 
-SAP says the offering combines Palantir’s AIP with SAP Data Accelerator, an SAP-managed solution that enables more secure access to data from SAP systems. [2] It is designed, SAP says, for large, complex data migrations involving SAP cloud solutions, where landscape scale, fragmentation or complexity calls for advanced AI-enabled analysis, planning and orchestration. [3]
+SAP says the offering combines Palantir’s AIP with SAP Data Accelerator, an SAP-managed solution that enables more secure access to data from SAP systems. It is designed, SAP says, for large, complex data migrations involving SAP cloud solutions, where landscape scale, fragmentation or complexity calls for advanced AI-enabled analysis, planning and orchestration.
 
-SAP also claims the offering helps customers on the RISE with SAP journey compress transformation cycles, reduce migration costs and achieve very high validation accuracy. [6] These are unquantified SAP claims: the material supplied does not quantify the savings or define the validation-accuracy measure. I would treat them as reasons to evaluate the offering, not as a business case for buying it.
+SAP also claims the offering helps customers on the RISE with SAP journey compress transformation cycles, reduce migration costs and achieve very high validation accuracy. The announcement does not quantify the savings or define the validation-accuracy measure. I would treat them as reasons to evaluate the offering, not as a business case for buying it.
 
 **Choose between staying put, testing and adopting**
 
@@ -76,12 +76,12 @@ Dated SAP changes to plan around, soonest first.
 
 ## Sources for the Take
 
-1. SAP says SAP Data Migration Acceleration by Palantir is generally available as one of its SAP Solution Extensions. ([SAP](https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/))
-2. SAP says the offering combines Palantir’s AIP with SAP Data Accelerator, an SAP-managed solution that enables more secure access to data from SAP systems. ([SAP](https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/))
-3. SAP says the offering is designed for large, complex data migration scenarios involving SAP cloud solutions where the scale, fragmentation, or complexity of the customer landscape requires advanced AI-enabled analysis, planning, and orchestration. ([SAP](https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/))
-4. SAP says SAP Data Migration Acceleration by Palantir is now available on SAP Store. ([SAP](https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/))
-5. SAP says that at SAP Sapphire in May, Palantir and SAP announced their intent to bring Palantir AIP for data migration scenarios to SAP customers under SAP Solution Extensions. ([SAP](https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/) · [SAP](https://news.sap.com/2026/05/sap-palantir-enhance-partnership-ai-supported-data-migration-tooling/))
-6. SAP says SAP Data Migration Acceleration helps customers on the RISE with SAP journey compress transformation cycles, reduce migration costs, and achieve very high validation accuracy. ([SAP](https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/))
+- SAP says SAP Data Migration Acceleration by Palantir is generally available as one of its SAP Solution Extensions. ([SAP](https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/))
+- SAP says the offering combines Palantir’s AIP with SAP Data Accelerator, an SAP-managed solution that enables more secure access to data from SAP systems. ([SAP](https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/))
+- SAP says the offering is designed for large, complex data migration scenarios involving SAP cloud solutions where the scale, fragmentation, or complexity of the customer landscape requires advanced AI-enabled analysis, planning, and orchestration. ([SAP](https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/))
+- SAP says SAP Data Migration Acceleration by Palantir is now available on SAP Store. ([SAP](https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/))
+- SAP says that at SAP Sapphire in May, Palantir and SAP announced their intent to bring Palantir AIP for data migration scenarios to SAP customers under SAP Solution Extensions. ([SAP](https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/) · [SAP](https://news.sap.com/2026/05/sap-palantir-enhance-partnership-ai-supported-data-migration-tooling/))
+- SAP says SAP Data Migration Acceleration helps customers on the RISE with SAP journey compress transformation cycles, reduce migration costs, and achieve very high validation accuracy. ([SAP](https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/))
 
 ---
 
