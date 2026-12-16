@@ -11,6 +11,7 @@
   python main.py reject <id> [--reason ..] [--notify]
   python main.py remind thursday|saturday send that day's LinkedIn post to Telegram (latest approved issue)
   python main.py collect-notes            save your Telegram /take messages and voice notes to notes/
+  python main.py refresh 2026-12-14       re-render an issue with the current checks (same stories), as a draft
   python main.py control-panel            send a pinnable Telegram message with "build now" / "collect notes" buttons
   python main.py check-sources            test the search/LLM keys and secrets
 
@@ -177,6 +178,40 @@ def cmd_notify(args) -> int:
     return 0
 
 
+def cmd_refresh(args) -> int:
+    """Re-render an issue (draft or already approved) with the current rules: same stories and Take, but the
+    copy-edit, fact-check, clean citations, images and QA run again. The result is a draft to approve again."""
+    from sapsignal.publishing.edition import load_edition, write_edition
+    from sapsignal.schemas import VerificationReport
+    src = next((f for f in (_folder("drafts", args.edition), _folder("published", args.edition))
+                if (f / "edition.json").exists()), None)
+    if src is None:
+        print(f"No issue {args.edition}.")
+        return 1
+    ed = load_edition(src)
+    reports = {p.stem: VerificationReport.model_validate_json(p.read_text(encoding="utf-8"))
+               for p in sorted((src / "evidence").glob("*.json"))}
+    if (src / "take_evidence.json").exists():
+        reports["_take"] = VerificationReport.model_validate_json((src / "take_evidence.json").read_text(encoding="utf-8"))
+    ed.warnings = [w for w in ed.warnings if w.startswith("authenticity:")]
+    ed.status = "draft"
+    staging = path_for("drafts") / f".refresh-{args.edition}"
+    if staging.exists():
+        shutil.rmtree(staging)
+    staging.mkdir(parents=True)
+    folder = write_edition(staging, ed, reports, get_config().get("publication", {}))
+    dst = _folder("drafts", args.edition)
+    if dst.exists():
+        shutil.rmtree(dst)
+    shutil.move(str(folder), str(dst))
+    shutil.rmtree(staging, ignore_errors=True)
+    if src.parent.name == "published" and src.exists():
+        shutil.rmtree(src)                       # back to a draft until you approve it again
+    print(f"Refreshed {args.edition} -> {dst} (draft; approve it again to get the LinkedIn kit)")
+    _gh_output(edition=args.edition, status="draft_ready")
+    return 0
+
+
 def cmd_approve(args) -> int:
     from sapsignal import deadlines as dl
     from sapsignal.editorial.quality_gate import find_banned
@@ -319,6 +354,9 @@ def main() -> int:
     p.add_argument("--notify", action="store_true", help="email + Telegram me the result when done")
     p.add_argument("--force", action="store_true", help="build even if an issue was made in the last 5 days")
     p.set_defaults(fn=cmd_run)
+    p = sub.add_parser("refresh", help="re-render an issue with the current checks; it comes back as a draft")
+    p.add_argument("edition", type=_edition)
+    p.set_defaults(fn=cmd_refresh)
     sub.add_parser("list").set_defaults(fn=cmd_list)
     sub.add_parser("radar").set_defaults(fn=cmd_radar)
     p = sub.add_parser("notify"); p.add_argument("kind", choices=["draft", "no-story", "published"])

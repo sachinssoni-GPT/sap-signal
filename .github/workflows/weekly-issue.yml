@@ -12,6 +12,10 @@ on:
         description: "Make a new draft even if one was made in the last 5 days"
         type: boolean
         default: false
+      refresh:
+        description: "Re-render this issue (YYYY-MM-DD) with the latest checks: same stories, back as a draft"
+        required: false
+        default: ""
   repository_dispatch:
     types: [sig-regenerate, sig-run, sig-weekly]   # Regenerate / "Build a new draft now" / Worker's Sunday cron
 
@@ -38,6 +42,7 @@ jobs:
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       EVENT_ACTION: ${{ github.event.action }}
       INPUT_FORCE: ${{ github.event.inputs.force }}
+      INPUT_REFRESH: ${{ github.event.inputs.refresh }}
       INPUT_EDITION: ${{ github.event.client_payload.date }}
     steps:
       - uses: actions/checkout@v4
@@ -55,7 +60,9 @@ jobs:
       - name: Generate the issue
         id: run
         run: |
-          if [ "$EVENT_ACTION" = "sig-regenerate" ]; then
+          if [ -n "$INPUT_REFRESH" ]; then
+            python main.py refresh "$INPUT_REFRESH"
+          elif [ "$EVENT_ACTION" = "sig-regenerate" ]; then
             python main.py reject "$INPUT_EDITION" --reason "regenerate requested" || true
             python main.py run --edition "$INPUT_EDITION"
           elif [ "$INPUT_FORCE" = "true" ] || [ "$EVENT_ACTION" = "sig-run" ]; then
