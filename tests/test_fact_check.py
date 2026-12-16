@@ -122,3 +122,12 @@ def test_take_has_no_inline_numbers_by_default():
     from sapsignal.publishing import edition
     assert edition._numbered("SAP says X is GA [C1, C4]. It adds Y [C5].", {"C1": 1, "C4": 2, "C5": 3}) == \
         "SAP says X is GA. It adds Y."
+
+
+def test_posts_end_with_code_chosen_hashtags():
+    from sapsignal.publishing import edition
+    ed = _edition()
+    ed.lead_id = "E1"
+    assert edition.hashtags(ed) == "#SAP #EnterpriseArchitecture #S4HANA"
+    out = edition._with_tags("Line one #random.\n\nLast line. #SAP #Foo", edition.hashtags(ed))
+    assert out.endswith("\n\n#SAP #EnterpriseArchitecture #S4HANA") and "#random" not in out and "#Foo" not in out

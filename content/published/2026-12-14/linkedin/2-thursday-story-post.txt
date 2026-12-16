@@ -20,3 +20,5 @@ If the existing approach is demonstrably fit, I would stay with it. If a represe
 The full Take is in this week’s newsletter.
 
 This week's full Take is in the newsletter: https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7527322632673988608
+
+#SAP #EnterpriseArchitecture #S4HANA

@@ -7,3 +7,5 @@ The dates matter, but so do the dependencies behind them: data readiness, integr
 Save it for your next planning discussion.
 
 The full issue: https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7527322632673988608
+
+#SAP #EnterpriseArchitecture #S4HANA

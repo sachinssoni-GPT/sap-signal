@@ -13,6 +13,16 @@ publication:
 
 linkedin:
   inline_citations: false   # true = show [1] [2] source markers inside the Take text
+  # Hashtags added by code to the end of every post (always-on ones first, then the lead story's beat)
+  hashtags: ["#SAP", "#EnterpriseArchitecture"]
+  max_hashtags: 3
+  beat_hashtags:
+    ecc_exit: "#S4HANA"
+    clean_core: "#CleanCore"
+    integration: "#SAPIntegration"
+    data_ai: "#SAPAI"
+    commercials: "#RISEwithSAP"
+    ecosystem: "#SAPEcosystem"
   # Paste your LinkedIn newsletter's URL here once you've created it (Creator Mode -> Write article ->
   # Create a newsletter). Used in the Thursday/Saturday posts. Empty = posts say "in this week's newsletter".
   newsletter_url: "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7527322632673988608"

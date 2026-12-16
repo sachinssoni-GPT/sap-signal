@@ -252,6 +252,35 @@ def render_linkedin_html(ed: Edition, issue_md: str) -> str:
     return _HTML.format(title=h.escape(ed.title), subtitle=h.escape(ed.description), body=body, first=h.escape(first))
 
 
+_TAG = re.compile(r"(?<![\w&])#[A-Za-z][\w]*")
+
+
+def hashtags(ed: Edition) -> str:
+    """Three hashtags chosen by code (the model often skips them): the always-on ones from config, then the
+    lead story's beat."""
+    li = _li_cfg()
+    base = list(li.get("hashtags", ["#SAP", "#EnterpriseArchitecture"]))
+    by_beat = li.get("beat_hashtags", {}) or {}
+    lead = next((x for x in ed.stories if x.candidate_id == ed.lead_id), ed.stories[0] if ed.stories else None)
+    tags = base + ([by_beat[lead.section]] if lead is not None and lead.section in by_beat else [])
+    seen, out = set(), []
+    for t in tags:
+        t = "#" + t.lstrip("#")
+        if t.lower() not in seen:
+            seen.add(t.lower())
+            out.append(t)
+    return " ".join(out[: int(li.get("max_hashtags", 3))])
+
+
+def _with_tags(text: str, tags: str) -> str:
+    """Drop any hashtags the model wrote and end the post with ours, on their own line."""
+    if not tags:
+        return text
+    body = _TAG.sub("", text)
+    body = re.sub(r"[ \t]+\n", "\n", re.sub(r"[ \t]{2,}", " ", body)).rstrip()
+    return f"{body}\n\n{tags}"
+
+
 def linkedin_texts(ed: Edition) -> dict:
     """Every ready-to-paste LinkedIn text, with the newsletter link and signup filled in by code."""
     li = _li_cfg()
@@ -268,6 +297,8 @@ def linkedin_texts(ed: Edition) -> dict:
     if signup:
         story += f"\n\n{li.get('signup_offer', 'Free checklist')}: {signup}"
     share = clean(pack.share_post)
+    tags = hashtags(ed)
+    share, story, caption = (_with_tags(t, tags) for t in (share, story, caption))
     title = f"{ed.title}\n\n{ed.description}\n"
     return {"share": share, "story": story, "caption": caption, "title": title,
             "carousel_title": clean(pack.carousel_title) or "This week in SAP: what changed and what's due",

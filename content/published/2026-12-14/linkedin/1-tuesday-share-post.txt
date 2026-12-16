@@ -7,3 +7,5 @@ I would start with the existing plan. If the team has a credible baseline and ma
 Compare the same scope on elapsed time, staff effort, exceptions and reconciliation. Then include access reviews, human validation, integration and support in the cost. A quicker analysis step can still create more work downstream.
 
 Also in this issue: SAP’s December security patches and the maintenance deadline radar.
+
+#SAP #EnterpriseArchitecture #S4HANA
