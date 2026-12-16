@@ -12,6 +12,7 @@ publication:
   timezone: "Asia/Kolkata"
 
 linkedin:
+  inline_citations: false   # true = show [1] [2] source markers inside the Take text
   # Paste your LinkedIn newsletter's URL here once you've created it (Creator Mode -> Write article ->
   # Create a newsletter). Used in the Thursday/Saturday posts. Empty = posts say "in this week's newsletter".
   newsletter_url: "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7527322632673988608"

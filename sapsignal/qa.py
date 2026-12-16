@@ -146,6 +146,14 @@ _DOUBLE = re.compile(r"\b([A-Za-z]{2,})\s+\1\b", re.I)
 _ALLOWED_DOUBLE = {"that", "had", "is"}
 
 
+# The writer describing its own inputs: readers never see "the material supplied".
+_META = re.compile(r"\b(the\s+(material|materials|text|article|sources?|quotes?|claims?|evidence|input|context|"
+                   r"information)\s+(supplied|provided|given|above|below|available to me)|"
+                   r"(supplied|provided)\s+(material|materials|sources?|text|article|claims?|quotes?)|"
+                   r"verified claims?|(based on|from) the (quotes|claims|material) (provided|supplied|given))\b",
+                   re.I)
+
+
 def check_text(name: str, text: str) -> list[str]:
     out = []
     odd = odd_characters(text)
@@ -157,6 +165,9 @@ def check_text(name: str, text: str) -> list[str]:
     for m in _DOUBLE.finditer(body):
         if m.group(1).lower() not in _ALLOWED_DOUBLE:
             out.append(f"BLOCKING: {name}: doubled word '{m.group(0)}'")
+    for m in _META.finditer(body):
+        out.append(f"BLOCKING: {name}: refers to the AI's own inputs ('{m.group(0)}'): say what is missing "
+                   "in the world instead, e.g. 'SAP has not published figures'")
     return out
 
 

@@ -126,8 +126,18 @@ def _li_cfg() -> dict:
     return get_config().get("linkedin", {}) or {}
 
 
+def _inline_refs() -> bool:
+    """linkedin.inline_citations: show [1] [2] markers in the Take (default off: clean reading text; the
+    sources still sit under the Take, labelled with the claim each one supports)."""
+    return bool(_li_cfg().get("inline_citations", False))
+
+
 def _numbered(text: str, mapping: dict[str, int]) -> str:
-    """[C3] / [C3, C4] -> [1] / [1][2] using the Sources numbering (LinkedIn strips in-page anchors)."""
+    """[C3] / [C3, C4] -> [1] / [1][2] using the Sources numbering (LinkedIn strips in-page anchors), or
+    removed entirely when inline citations are off."""
+    if not _inline_refs():
+        mapping = {}
+
     def sub(m):
         nums = [mapping[i] for i in _ids(m.group(1)) if i in mapping]
         return "".join(f"[{n}]" for n in nums)
@@ -206,7 +216,8 @@ def render_issue_md(ed: Edition, take_report: VerificationReport | None) -> str:
         lines += ["## Sources for the Take", ""]
         for i, (_, text, links) in enumerate(srcs, start=1):
             link = " · ".join(f"[{o}]({u})" for o, u in links[:2])
-            lines.append(f"{i}. {text}" + (f" ({link})" if link else ""))
+            lead = f"{i}." if _inline_refs() else "-"
+            lines.append(f"{lead} {text}" + (f" ({link})" if link else ""))
         lines.append("")
     credit = (get_config().get("publication", {}) or {}).get(
         "credit", "Designed by {author} · Curated with AI · Every story checked against its sources")

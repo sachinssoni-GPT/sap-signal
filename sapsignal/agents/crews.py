@@ -46,7 +46,10 @@ ATTRIBUTION = (
     "(3) Copy numbers, percentages, durations, dates and their units exactly as the source states them. Never "
     "convert, round or infer them: 'until the end of 2030' is not 'one year'; '2 percentage points' is not "
     "'2%' of the total. If you are unsure, quote the source's wording. (4) Never contradict the KNOWN SAP DATES "
-    "given to you; if the article seems to, say what the article says and credit it.")
+    "given to you; if the article seems to, say what the article says and credit it. (5) Never refer to your "
+    "own inputs: no 'the material supplied', 'the sources provided', 'the claims above', 'the quotes', 'the "
+    "article/text given'. Readers never see those. Say what is missing in the world instead: 'SAP has not "
+    "published figures for ...'.")
 
 
 def reference_facts() -> str:
@@ -683,6 +686,9 @@ def run_fact_check(fields: dict[str, str], evidence: str, reference: str) -> Fac
                      "'Fact:' / 'known' without its attribution.\n"
                      "- wrong_number: a number, percentage, duration or date that differs from the quotes or the "
                      "known dates (e.g. 'one-year extension' when the source says until 2030).\n"
+                     "- meta: text that refers to the writer's own inputs instead of the world ('the material supplied', "
+                     "'the sources provided', 'the claims above', 'based on the quotes'). Fix by saying what is "
+                     "missing in the world, e.g. 'SAP has not published figures for the savings'.\n"
                      "- unsupported: a specific factual statement (figure, date, quote, named event) found in no "
                      "source quote. Not opinions, advice or analysis clearly framed as such.\n"
                      "For each: field id copied exactly; quote = the exact faulty text copied character for "

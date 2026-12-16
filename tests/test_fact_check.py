@@ -109,3 +109,16 @@ def test_retired_model_moves_every_later_call_to_the_fallback():
         assert llm._resolve_model("briefer") == nxt
     finally:
         llm._GONE.clear()
+
+
+def test_meta_language_about_inputs_is_blocking():
+    bad = "These are unquantified SAP claims: the material supplied does not quantify the savings."
+    assert any("own inputs" in w for w in qa.check_text("take", bad))
+    assert not qa.check_text("take", "SAP has not published figures for the savings. The sources it cites are "
+                                      "its own customers.")
+
+
+def test_take_has_no_inline_numbers_by_default():
+    from sapsignal.publishing import edition
+    assert edition._numbered("SAP says X is GA [C1, C4]. It adds Y [C5].", {"C1": 1, "C4": 2, "C5": 3}) == \
+        "SAP says X is GA. It adds Y."
