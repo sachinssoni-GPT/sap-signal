@@ -1,0 +1,87 @@
+{
+  "candidate_id": "E9",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "CJ Freshway reports that its total SAP maintenance costs fell by more than 50% after selecting Rimini Street for SAP ERP support.",
+      "central": true,
+      "claim_type": "general"
+    },
+    {
+      "id": "C2",
+      "text": "The release does not disclose the deal size or duration.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C3",
+      "text": "CJ Freshway links the savings to innovation capacity, but no specific project or commercial commitment is identified.",
+      "central": false,
+      "claim_type": "general"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "C1",
+      "url": "https://www.tradingview.com/news/tradingview:51ba2edce58a7:0-rimini-street-inc-rmni-reports-cj-freshway-cut-sap-maintenance-costs-over-50/",
+      "quote": "CJ Freshway selected Rimini Street for SAP ERP support and reports a reduction of more than 50% in total SAP maintenance costs.",
+      "origin": "tradingview.com",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.tradingview.com/news/tradingview:51ba2edce58a7:0-rimini-street-inc-rmni-reports-cj-freshway-cut-sap-maintenance-costs-over-50/",
+      "retrieved_at": "2026-12-20T06:59:41+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C2",
+      "url": "https://www.tradingview.com/news/tradingview:51ba2edce58a7:0-rimini-street-inc-rmni-reports-cj-freshway-cut-sap-maintenance-costs-over-50/",
+      "quote": "The customer win may indicate demand for Rimini Street's support services; deal size and duration were not disclosed.",
+      "origin": "tradingview.com",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.tradingview.com/news/tradingview:51ba2edce58a7:0-rimini-street-inc-rmni-reports-cj-freshway-cut-sap-maintenance-costs-over-50/",
+      "retrieved_at": "2026-12-20T06:59:41+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C3",
+      "url": "https://www.tradingview.com/news/tradingview:51ba2edce58a7:0-rimini-street-inc-rmni-reports-cj-freshway-cut-sap-maintenance-costs-over-50/",
+      "quote": "The customer links support savings to innovation capacity, but the release identifies no specific project or commercial commitment.",
+      "origin": "tradingview.com",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.tradingview.com/news/tradingview:51ba2edce58a7:0-rimini-street-inc-rmni-reports-cj-freshway-cut-sap-maintenance-costs-over-50/",
+      "retrieved_at": "2026-12-20T06:59:41+00:00",
+      "quote_verified": true
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    }
+  ],
+  "summary": "Read at tradingview.com; 3 claim(s) matched verbatim.",
+  "narrative_assessment": {
+    "source_perspectives": [],
+    "official_positions": [],
+    "competing_interpretations": [],
+    "independently_verified_facts": [],
+    "disputed_claims": [],
+    "propaganda_or_messaging_indicators": []
+  }
+}

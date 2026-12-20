@@ -1,0 +1,11 @@
+Program closure left 52% of participant plans in SAP CRM.
+
+That was the position when the NDIA’s SAP-to-Salesforce replacement program closed in June 2025. The transition now has a statutory deadline of 1 October 2027. Closure and completion are not the same thing.
+
+For SAP leaders, the lesson is to put coexistence and commercial governance on the same page. What remains in the old system? Who owns the handoffs and reconciliation? And as the new platform becomes essential, when do we revisit value for money?
+
+The contract value grew, but that figure alone does not tell us whether the price was unreasonable or why the transition remained unfinished.
+
+Also in this issue: the EU Data Act’s cloud switching charges ban and CJ Freshway’s reported maintenance cost reduction.
+
+#SAP #EnterpriseArchitecture #SAPEcosystem

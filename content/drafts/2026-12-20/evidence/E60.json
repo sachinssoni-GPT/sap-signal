@@ -1,0 +1,133 @@
+{
+  "candidate_id": "E60",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Australia’s Auditor-General found that the NDIA did not effectively design and deliver its replacement of an SAP-based customer system with Salesforce.",
+      "central": true,
+      "claim_type": "general"
+    },
+    {
+      "id": "C2",
+      "text": "When the program closed in June 2025, 52% of participant plans remained in SAP CRM.",
+      "central": true,
+      "claim_type": "general"
+    },
+    {
+      "id": "C3",
+      "text": "Salesforce contract value grew from A$27.0 million in April 2020 to an estimated A$295.6 million by September 2026, while licenses rose from 5,000 to 16,000.",
+      "central": true,
+      "claim_type": "general"
+    },
+    {
+      "id": "C4",
+      "text": "The audit found that the agency did not review value for money, return to market or revise commercial terms as Salesforce became part of core processes.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C5",
+      "text": "Recent NDIS legislation requires the transition to finish by 1 October 2027.",
+      "central": true,
+      "claim_type": "general"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "C1",
+      "url": "https://erp.today/audit-finds-australian-agencys-move-from-sap-crm-to-salesforce-fell-short/",
+      "quote": "Australia’s Auditor-General found that the National Disability Insurance Agency (NDIA) did not effectively design and deliver its program to replace an SAP-based customer system with Salesforce, in a report dated 14 December.",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/audit-finds-australian-agencys-move-from-sap-crm-to-salesforce-fell-short/",
+      "retrieved_at": "2026-12-20T06:58:43+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C2",
+      "url": "https://erp.today/audit-finds-australian-agencys-move-from-sap-crm-to-salesforce-fell-short/",
+      "quote": "When the program closed in June 2025, 52% of participant plans remained in SAP CRM.",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/audit-finds-australian-agencys-move-from-sap-crm-to-salesforce-fell-short/",
+      "retrieved_at": "2026-12-20T06:58:43+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C3",
+      "url": "https://erp.today/audit-finds-australian-agencys-move-from-sap-crm-to-salesforce-fell-short/",
+      "quote": "Salesforce contract value grew from A$27.0 million (about US$17.3 million) and 5,000 licenses in April 2020 to an estimated A$295.6 million (about US$189.3 million) by September 2026, with licenses rising to 16,000.",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/audit-finds-australian-agencys-move-from-sap-crm-to-salesforce-fell-short/",
+      "retrieved_at": "2026-12-20T06:58:43+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C4",
+      "url": "https://erp.today/audit-finds-australian-agencys-move-from-sap-crm-to-salesforce-fell-short/",
+      "quote": "The audit finds the agency left value for money unreviewed and did not go back to market or revise its commercial terms while Salesforce became part of core business processes.",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/audit-finds-australian-agencys-move-from-sap-crm-to-salesforce-fell-short/",
+      "retrieved_at": "2026-12-20T06:58:43+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C5",
+      "url": "https://erp.today/audit-finds-australian-agencys-move-from-sap-crm-to-salesforce-fell-short/",
+      "quote": "Recent changes to NDIS legislation require the move to finish by 1 October 2027.",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/audit-finds-australian-agencys-move-from-sap-crm-to-salesforce-fell-short/",
+      "retrieved_at": "2026-12-20T06:58:43+00:00",
+      "quote_verified": true
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    }
+  ],
+  "summary": "Read at erp.today; 5 claim(s) matched verbatim.",
+  "narrative_assessment": {
+    "source_perspectives": [],
+    "official_positions": [],
+    "competing_interpretations": [],
+    "independently_verified_facts": [],
+    "disputed_claims": [],
+    "propaganda_or_messaging_indicators": []
+  }
+}

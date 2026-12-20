@@ -1,0 +1,133 @@
+{
+  "candidate_id": "E112",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Cloud providers serving EU customers must stop charging for switching on 12 Jan 2027.",
+      "central": true,
+      "claim_type": "general"
+    },
+    {
+      "id": "C2",
+      "text": "The ban includes data egress charges but excludes standard service fees and proportionate early termination penalties.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C3",
+      "text": "According to DLA Piper, infrastructure, platform and software services offered to EU customers can fall under the rules regardless of where the provider is established.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C4",
+      "text": "Certain custom-built services not sold at broad commercial scale through a provider's catalogue fall outside the ban.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C5",
+      "text": "OVHcloud says dependencies on proprietary formats, provider-specific services and staff skills remain.",
+      "central": false,
+      "claim_type": "general"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "C1",
+      "url": "https://erp.today/eu-data-act-bans-cloud-switching-charges-starting-january-12-2027/",
+      "quote": "Cloud providers serving EU customers must stop charging for switching on January 12, 2027, when the EU Data Act withdraws those fees entirely.",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/eu-data-act-bans-cloud-switching-charges-starting-january-12-2027/",
+      "retrieved_at": "2026-12-20T06:58:42+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C2",
+      "url": "https://erp.today/eu-data-act-bans-cloud-switching-charges-starting-january-12-2027/",
+      "quote": "Egress fees, the charges for moving data out to another provider or to on-premises infrastructure, fall inside the ban. Standard service fees and proportionate early termination penalties do not.",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/eu-data-act-bans-cloud-switching-charges-starting-january-12-2027/",
+      "retrieved_at": "2026-12-20T06:58:42+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C3",
+      "url": "https://erp.today/eu-data-act-bans-cloud-switching-charges-starting-january-12-2027/",
+      "quote": "Infrastructure, platform, and software services can all fall under the rules when offered to EU customers, DLA Piper notes, wherever the provider is established.",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/eu-data-act-bans-cloud-switching-charges-starting-january-12-2027/",
+      "retrieved_at": "2026-12-20T06:58:42+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C4",
+      "url": "https://erp.today/eu-data-act-bans-cloud-switching-charges-starting-january-12-2027/",
+      "quote": "Custom-built services fall outside the ban when the provider does not sell them at broad commercial scale through its catalogue.",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/eu-data-act-bans-cloud-switching-charges-starting-january-12-2027/",
+      "retrieved_at": "2026-12-20T06:58:42+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C5",
+      "url": "https://erp.today/eu-data-act-bans-cloud-switching-charges-starting-january-12-2027/",
+      "quote": "OVHcloud points to proprietary data formats, applications tied to provider-specific services, and staff trained on one environment as dependencies the regulation leaves untouched.",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/eu-data-act-bans-cloud-switching-charges-starting-january-12-2027/",
+      "retrieved_at": "2026-12-20T06:58:42+00:00",
+      "quote_verified": true
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    }
+  ],
+  "summary": "Read at erp.today; 5 claim(s) matched verbatim.",
+  "narrative_assessment": {
+    "source_perspectives": [],
+    "official_positions": [],
+    "competing_interpretations": [],
+    "independently_verified_facts": [],
+    "disputed_claims": [],
+    "propaganda_or_messaging_indicators": []
+  }
+}

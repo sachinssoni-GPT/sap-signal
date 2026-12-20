@@ -1,0 +1,209 @@
+{
+  "edition_date": "2026-12-20",
+  "edition_id": "2026-12-20",
+  "issue_no": 6,
+  "run_id": "20261220-065822",
+  "title": "NDIA’s SAP Replacement: Contract Value, Coexistence and a Deadline",
+  "description": "The contract figures and unfinished transition show why replacing a core application requires commercial discipline as well as a plan for coexistence.",
+  "lead_id": "E60",
+  "stories": [
+    {
+      "rank": 1,
+      "candidate_id": "E60",
+      "headline": "Australian Auditor-General finds SAP-to-Salesforce replacement fell short",
+      "summary": "The NDIA’s replacement of its SAP customer relationship management system with Salesforce was not effectively designed or delivered, Australia’s Auditor-General found; 52% of participant plans remained in SAP when the program closed in June 2025. Salesforce contract value grew from A$27.0 million to an estimated A$295.6 million by September 2026. Legislation requires the move to finish by 1 Oct 2027.",
+      "why_it_matters": "SAP leaders should reassess commercial terms and value for money when a supplementary platform becomes a replacement, while budgeting for the remaining transition.",
+      "confidence": "developing",
+      "score": 65.0,
+      "sources": [
+        {
+          "origin": "ERP Today",
+          "url": "https://erp.today/audit-finds-australian-agencys-move-from-sap-crm-to-salesforce-fell-short/",
+          "tier": "trade_press",
+          "perspective": "unclassified"
+        }
+      ],
+      "section": "ecosystem",
+      "vendor_only": false,
+      "also_reported": [],
+      "checked_claims": 5,
+      "authenticity": "read from ERP Today; 5 claims matched word for word"
+    },
+    {
+      "rank": 2,
+      "candidate_id": "E112",
+      "headline": "EU Data Act bans cloud switching charges from 12 Jan 2027",
+      "summary": "Cloud providers serving EU customers must stop charging for switching on 12 Jan 2027, including fees for moving data out, although standard service fees and proportionate early termination penalties remain. According to DLA Piper, infrastructure, platform and software services can all fall under the rules; certain custom-built services are exempt.",
+      "why_it_matters": "SAP leaders should review cloud exit clauses and budget for remaining contract costs and technical dependencies, even when switching fees are banned.",
+      "confidence": "developing",
+      "score": 85.0,
+      "sources": [
+        {
+          "origin": "ERP Today",
+          "url": "https://erp.today/eu-data-act-bans-cloud-switching-charges-starting-january-12-2027/",
+          "tier": "trade_press",
+          "perspective": "unclassified"
+        }
+      ],
+      "section": "commercials",
+      "vendor_only": false,
+      "also_reported": [],
+      "checked_claims": 5,
+      "authenticity": "read from ERP Today; 5 claims matched word for word"
+    },
+    {
+      "rank": 3,
+      "candidate_id": "E9",
+      "headline": "CJ Freshway reports SAP maintenance costs down over 50% after support switch",
+      "summary": "Total SAP maintenance costs fell by more than 50% after CJ Freshway selected Rimini Street for SAP ERP support, according to a Rimini Street release reporting the customer's result. The deal size and duration were not disclosed, and the customer linked savings to innovation capacity without identifying a specific project or commercial commitment.",
+      "why_it_matters": "SAP leaders evaluating third-party support can use the reported saving as a prompt to assess their own maintenance budgets, but cannot benchmark contract economics from this case.",
+      "confidence": "developing",
+      "score": 65.0,
+      "sources": [
+        {
+          "origin": "tradingview.com",
+          "url": "https://www.tradingview.com/news/tradingview:51ba2edce58a7:0-rimini-street-inc-rmni-reports-cj-freshway-cut-sap-maintenance-costs-over-50/",
+          "tier": "unknown",
+          "perspective": "unclassified"
+        }
+      ],
+      "section": "commercials",
+      "vendor_only": true,
+      "also_reported": [
+        {
+          "origin": "gurufocus.com",
+          "url": "",
+          "tier": "unknown",
+          "perspective": "unclassified"
+        },
+        {
+          "origin": "tradersunion.com",
+          "url": "",
+          "tier": "unknown",
+          "perspective": "unclassified"
+        }
+      ],
+      "checked_claims": 3,
+      "authenticity": "read from tradingview.com; 3 claims matched word for word; also carried by 2 other outlet(s); vendor source only"
+    }
+  ],
+  "take": {
+    "format": "by_the_numbers",
+    "title": "NDIA’s SAP Replacement: Contract Value, Coexistence and a Deadline",
+    "dek": "The contract figures and unfinished transition show why replacing a core application requires commercial discipline as well as a plan for coexistence.",
+    "sections": [
+      {
+        "heading": "52%: closure did not mean completion",
+        "body": "52% of participant plans remained in SAP CRM when the National Disability Insurance Agency’s program closed in June 2025. [C2]\n\nAustralia’s Auditor-General found that the agency did not effectively design and deliver the program to replace its SAP-based customer system with Salesforce. [C1] That finding matters because the program’s closure and the transition’s completion are not the same event.\n\nFor a customer planning a similar replacement, the immediate question is not just how much has moved. It is what must continue to work while plans remain in the old system: ownership, access, handoffs, reconciliation and support. The reported audit findings do not establish the particular dependencies in the NDIA landscape, so I would treat those as questions for the agency, not as findings of the audit.\n\nI would ask for a dated reconciliation of the remaining plans, their dependencies, named owners and the tests needed to confirm completion. That gives a CIO something concrete to review and a basis for deciding what must stay supported.\n\nThe reported figures do not explain why that share remained in SAP CRM. I would want that explanation before deciding whether the remaining work is principally a migration, process or delivery problem."
+      },
+      {
+        "heading": "A$27.0 million to A$295.6 million: value without a fresh test",
+        "body": "ERP Today reports that the Salesforce contract value grew from A$27.0 million in April 2020 to an estimated A$295.6 million by September 2026. [C3] That is an estimated contract value, not a confirmed spending figure.\n\nIt is the commercial figure I would put beside the transition plan, not in a separate procurement slide. For a customer, a growing contract can be reasonable if the scope and value justify it. The concern is whether those assumptions were tested as the dependency deepened.\n\nThe audit found that the agency did not review value for money, return to market or revise its commercial terms while Salesforce became part of core business processes. [C4] That is a gap in commercial governance. It does not, by itself, establish that the price was unreasonable or explain every cause of the increase.\n\nMy view: the more central a platform becomes, the more important it is to revisit the commercial position before the remaining choices become harder to exercise."
+      },
+      {
+        "heading": "5,000 to 16,000: more licences, more questions",
+        "body": "ERP Today reports that Salesforce licences rose from 5,000 in April 2020 to 16,000 by September 2026. [C3]\n\nLicence growth tells a customer to look beyond the contract total. Which roles need access? Which capabilities are being used? What obligations continue while the old and new systems coexist? Those answers help establish whether the commercial footprint matches the operating model.\n\nThe figures do not tell us why the licence count rose, how many licences were active or what each one cost. I would not use the increase alone as evidence of waste. But I would expect those questions to be part of a value-for-money review, especially when the application is becoming embedded in core processes. [C4]"
+      },
+      {
+        "heading": "1 Oct 2027: the deadline is not a delivery plan",
+        "body": "ERP Today reports that recent changes to NDIS legislation require the transition to finish by 1 Oct 2027. [C5] For the agency, that makes the remaining scope a statutory delivery commitment. The report does not establish why that date was chosen.\n\nI would want a plan that identifies what remains, who owns each dependency and how completion will be verified. A deadline can focus decisions; it cannot resolve an unclear data boundary or an untested handoff on its own.\n\nTaken together, the numbers describe two points in the timeline: a substantial share of plans remained in SAP at program closure in June 2025, and the contract estimate was higher by September 2026. The reported figures do not establish what happened to those plans in the interval or a causal link to the contract increase.\n\nThey do show why architecture, delivery and procurement need to be governed together: closing a program is not the same as retiring a dependency."
+      }
+    ],
+    "watch": [
+      "The plan and progress toward the 1 Oct 2027 statutory transition deadline.",
+      "Whether the agency reviews Salesforce value for money or revises its commercial terms.",
+      "An explanation of the remaining SAP CRM workload and how completion will be verified."
+    ],
+    "social_post": "The NDIA program closed with plans still in SAP; the Salesforce contract estimate later rose. What should a CIO ask before declaring a replacement complete?",
+    "seo_description": "An architect examines the NDIA’s SAP-to-Salesforce transition, rising contract value and statutory deadline.",
+    "slug": "ndia-sap-salesforce-replacement-contract-transition-deadline"
+  },
+  "take_ids": [
+    "E60"
+  ],
+  "take_from_notes": false,
+  "intro": "The NDIA’s SAP-to-Salesforce replacement closed with 52% of participant plans still in SAP—and a statutory deadline to finish the move.",
+  "linkedin": {
+    "share_post": "Program closure left 52% of participant plans in SAP CRM.\n\nThat was the position when the NDIA’s SAP-to-Salesforce replacement program closed in June 2025. The transition now has a statutory deadline of 1 October 2027. Closure and completion are not the same thing.\n\nFor SAP leaders, the lesson is to put coexistence and commercial governance on the same page. What remains in the old system? Who owns the handoffs and reconciliation? And as the new platform becomes essential, when do we revisit value for money?\n\nThe contract value grew, but that figure alone does not tell us whether the price was unreasonable or why the transition remained unfinished.\n\nAlso in this issue: the EU Data Act’s cloud switching charges ban and CJ Freshway’s reported maintenance cost reduction.",
+    "story_post": "Closing a program is not the same as retiring a dependency.\n\nI tend to look at a replacement through the connections around the application, not just the application itself.\n\nA new platform may be live. The program may have closed. But if business records remain in the old system, someone still needs to own access, support, handoffs and reconciliation.\n\nThat is what stands out to me in the NDIA case. When its SAP-to-Salesforce program closed in June 2025, 52% of participant plans remained in SAP CRM. The reported findings do not explain why, or tell us what happened to those plans afterwards.\n\nI would resist turning that number into a simple verdict on migration. It raises a more useful question: what evidence tells us the old dependency can actually be retired?\n\nMy practical takeaway is to keep a dated coexistence register alongside the delivery plan. For each remaining workload, identify its owner, dependencies, support arrangements and the test that will confirm it has moved successfully.\n\nThen review the commercial position too. The more embedded the new platform becomes, the harder it may be to exercise alternatives.\n\nThe full Take is in this week’s newsletter.",
+    "story_needs_input": false,
+    "carousel_caption": "A deadline is only useful if the dependencies are visible.\n\nThis week’s carousel brings together five things SAP leaders should have on their radar, alongside dates for the NDIS transition and SAP maintenance.\n\nUse it to start a conversation about what needs to move, what needs support and who owns the decisions.\n\nSave it for your next planning discussion.",
+    "carousel_title": "Five Things and the SAP Deadline Radar"
+  },
+  "deadlines_new": [
+    {
+      "item": "Complete the NDIS move from SAP CRM",
+      "product": "SAP CRM",
+      "date": "2027-10-01",
+      "kind": "other",
+      "source": "https://erp.today/audit-finds-australian-agencys-move-from-sap-crm-to-salesforce-fell-short/",
+      "status": "new"
+    }
+  ],
+  "quality": {
+    "verdict": "pass",
+    "checks": [
+      {
+        "name": "citations_reference_real_claims",
+        "passed": true,
+        "severity": "block",
+        "detail": "unknown claim ids: []"
+      },
+      {
+        "name": "cites_evidence",
+        "passed": true,
+        "severity": "block",
+        "detail": "the piece cites no verified claim"
+      },
+      {
+        "name": "no_banned_terms",
+        "passed": true,
+        "severity": "block",
+        "detail": "contains banned term(s): []"
+      },
+      {
+        "name": "word_count_in_range",
+        "passed": true,
+        "severity": "info",
+        "detail": "632 words (aim 400-650)"
+      },
+      {
+        "name": "has_sections",
+        "passed": true,
+        "severity": "info",
+        "detail": "4 sections"
+      },
+      {
+        "name": "headings_are_specific",
+        "passed": true,
+        "severity": "info",
+        "detail": "stock headings: []"
+      },
+      {
+        "name": "no_generic_phrases",
+        "passed": true,
+        "severity": "info",
+        "detail": "found: []"
+      },
+      {
+        "name": "no_dated_forecasts",
+        "passed": true,
+        "severity": "info",
+        "detail": "contains odds or 'check me on' language"
+      },
+      {
+        "name": "title_length",
+        "passed": true,
+        "severity": "info",
+        "detail": "9 words"
+      }
+    ],
+    "issues": [],
+    "feedback": ""
+  },
+  "warnings": [
+    "FACT CHECK fixed (unsupported) in linkedin.story_post: 'After more than 20 years working with SAP, I tend to look at a replacement through the connections around the application, not just the application itself.' -> 'I tend to look at a replacement through the connections around the application, not just the application itself.' (No source quote supports the claim of more than 20 years working with SAP.)",
+    "thin issue: only 3 items could be read and checked"
+  ],
+  "status": "draft"
+}

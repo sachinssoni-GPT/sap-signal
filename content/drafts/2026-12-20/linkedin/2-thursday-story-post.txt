@@ -1,0 +1,19 @@
+Closing a program is not the same as retiring a dependency.
+
+I tend to look at a replacement through the connections around the application, not just the application itself.
+
+A new platform may be live. The program may have closed. But if business records remain in the old system, someone still needs to own access, support, handoffs and reconciliation.
+
+That is what stands out to me in the NDIA case. When its SAP-to-Salesforce program closed in June 2025, 52% of participant plans remained in SAP CRM. The reported findings do not explain why, or tell us what happened to those plans afterwards.
+
+I would resist turning that number into a simple verdict on migration. It raises a more useful question: what evidence tells us the old dependency can actually be retired?
+
+My practical takeaway is to keep a dated coexistence register alongside the delivery plan. For each remaining workload, identify its owner, dependencies, support arrangements and the test that will confirm it has moved successfully.
+
+Then review the commercial position too. The more embedded the new platform becomes, the harder it may be to exercise alternatives.
+
+The full Take is in this week’s newsletter.
+
+This week's full Take is in the newsletter: https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7527322632673988608
+
+#SAP #EnterpriseArchitecture #SAPEcosystem
