@@ -1,0 +1,133 @@
+{
+  "candidate_id": "E4",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "SAP and Pigment announced exclusive discussions for SAP to acquire the AI-native enterprise planning platform.",
+      "central": true,
+      "claim_type": "general"
+    },
+    {
+      "id": "C2",
+      "text": "Closing is expected in the first half of 2027, subject to works council consultation and customary conditions, including regulatory approvals.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C3",
+      "text": "SAP intends Pigment to become its enterprise planning platform of choice after completion, while retaining multi-vendor connectivity.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C4",
+      "text": "SAP expects to integrate its planning solutions with Pigment, while SAP Analytics Cloud and SAP Integrated Business Planning remain core parts of its planning offering.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C5",
+      "text": "The planned transaction's terms were not disclosed.",
+      "central": false,
+      "claim_type": "general"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "C1",
+      "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+      "quote": "SAP SE](https://www.sap.com/) (NYSE: [SAP](#financial-modal)) and Pigment today announced they have entered exclusive discussions for SAP to acquire Pigment, an AI-native enterprise planning platform.",
+      "origin": "prnewswire.com",
+      "stance": "supports",
+      "source_tier": "vendor",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+      "retrieved_at": "2026-12-27T07:41:53+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C2",
+      "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+      "quote": "The planned transaction is subject to consultation with Pigment's works council as well as customary closing conditions, including regulatory approvals. Under these conditions, closing can be expected for the first half of 2027.",
+      "origin": "prnewswire.com",
+      "stance": "supports",
+      "source_tier": "vendor",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+      "retrieved_at": "2026-12-27T07:41:53+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C3",
+      "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+      "quote": "Following completion of the transaction, Pigment is intended to become SAP's enterprise planning platform of choice, while continuing to support open, multi-vendor connectivity across customers' existing technology landscapes.",
+      "origin": "prnewswire.com",
+      "stance": "supports",
+      "source_tier": "vendor",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+      "retrieved_at": "2026-12-27T07:41:53+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C4",
+      "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+      "quote": "SAP is expected to integrate its planning solutions with Pigment's planning portfolio, ensuring a non-disruptive adoption path for SAP customers. SAP Analytics Cloud and SAP Integrated Business Planning will continue to be core parts of SAP's enterprise planning solutions.",
+      "origin": "prnewswire.com",
+      "stance": "supports",
+      "source_tier": "vendor",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+      "retrieved_at": "2026-12-27T07:41:53+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C5",
+      "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+      "quote": "Under these conditions, closing can be expected for the first half of 2027. Terms of the planned transaction were not disclosed.",
+      "origin": "prnewswire.com",
+      "stance": "supports",
+      "source_tier": "vendor",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+      "retrieved_at": "2026-12-27T07:41:53+00:00",
+      "quote_verified": true
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    }
+  ],
+  "summary": "Read at prnewswire.com; 5 claim(s) matched verbatim.",
+  "narrative_assessment": {
+    "source_perspectives": [],
+    "official_positions": [],
+    "competing_interpretations": [],
+    "independently_verified_facts": [],
+    "disputed_claims": [],
+    "propaganda_or_messaging_indicators": []
+  }
+}

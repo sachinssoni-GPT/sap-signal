@@ -1,0 +1,181 @@
+{
+  "candidate_id": "E4",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "SAP SE and Pigment announced on Dec. 22, 2026, that they had entered exclusive discussions for SAP to acquire Pigment, an AI-native enterprise planning platform.",
+      "central": true,
+      "claim_type": "official_statement"
+    },
+    {
+      "id": "C2",
+      "text": "The planned transaction is subject to consultation with Pigment's works council and customary closing conditions, including regulatory approvals; closing can be expected in the first half of 2027. Terms of the planned transaction were not disclosed.",
+      "central": true,
+      "claim_type": "official_statement"
+    },
+    {
+      "id": "C3",
+      "text": "SAP said the planned acquisition is designed to connect enterprise planning disciplines—including finance, supply chain, HR, spend and sales—and financial consolidation on a single AI-native platform integrated into SAP Autonomous Suite and SAP Business AI Platform.",
+      "central": false,
+      "claim_type": "official_statement"
+    },
+    {
+      "id": "C4",
+      "text": "SAP said that, following completion of the transaction, Pigment is intended to become SAP's enterprise planning platform of choice, while Pigment's portfolio will remain available to its customers.",
+      "central": false,
+      "claim_type": "official_statement"
+    },
+    {
+      "id": "C5",
+      "text": "SAP said its SAP Analytics Cloud and SAP Integrated Business Planning products will continue to be core parts of its enterprise planning solutions.",
+      "central": false,
+      "claim_type": "official_statement"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "C1",
+      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "quote": "Crespo told CNBC that SAP initially approached Pigment shortly after its funding round closed in October about a potential acquisition.",
+      "origin": "CNBC interview with Pigment co-CEO Éléonore Crespo",
+      "stance": "supports",
+      "source_tier": "tier1_press",
+      "source_perspective": "financial_press",
+      "resolved_url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "retrieved_at": "2026-12-27T07:42:35+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C2",
+      "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "quote": "The planned transaction is subject to consultation with Pigment’s works council as well as customary closing conditions, including regulatory approvals. Under these conditions, closing can be expected for the first half of 2027.",
+      "origin": "SAP SE press release",
+      "stance": "supports",
+      "source_tier": "primary",
+      "source_perspective": "sap_official",
+      "resolved_url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "retrieved_at": "2026-12-27T07:42:35+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C2",
+      "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "quote": "Terms of the planned transaction were not disclosed.",
+      "origin": "SAP SE press release",
+      "stance": "supports",
+      "source_tier": "primary",
+      "source_perspective": "sap_official",
+      "resolved_url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "retrieved_at": "2026-12-27T07:42:35+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C2",
+      "url": "https://tech.eu/2026/12/22/sap-enters-exclusive-talks-to-acquire-french-enterprise-planning-company-pigment/",
+      "quote": "The proposed transaction is subject to consultation with Pigment’s works council and customary closing conditions, including regulatory approvals. The companies expect it to close in the first half of 2027, subject to those conditions.",
+      "origin": "Tech.eu reporting the companies' announced conditions",
+      "stance": "supports",
+      "source_tier": "unknown",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://tech.eu/2026/12/22/sap-enters-exclusive-talks-to-acquire-french-enterprise-planning-company-pigment/",
+      "retrieved_at": "2026-12-27T07:42:35+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C3",
+      "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "quote": "The acquisition is designed to connect the core disciplines of enterprise planning—finance, supply chain, HR, spend and sales—and financial consolidation on a single, AI-native platform deeply integrated into SAP Autonomous Suite and SAP Business AI Platform.",
+      "origin": "SAP SE press release",
+      "stance": "supports",
+      "source_tier": "primary",
+      "source_perspective": "sap_official",
+      "resolved_url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "retrieved_at": "2026-12-27T07:42:35+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C4",
+      "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "quote": "Following completion of the transaction, Pigment is intended to become SAP’s enterprise planning platform of choice, while continuing to support open, multi-vendor connectivity across customers’ existing technology landscapes.",
+      "origin": "SAP SE press release",
+      "stance": "supports",
+      "source_tier": "primary",
+      "source_perspective": "sap_official",
+      "resolved_url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "retrieved_at": "2026-12-27T07:42:35+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C4",
+      "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+      "quote": "Pigment's portfolio will remain available to their customers.",
+      "origin": "SAP SE press release",
+      "stance": "supports",
+      "source_tier": "vendor",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+      "retrieved_at": "2026-12-27T07:41:44+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C4",
+      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "quote": "\"What I can tell you is that from a planning perspective, we are becoming SAP's enterprise platform of choice.\"",
+      "origin": "CNBC interview with Pigment co-CEO Éléonore Crespo",
+      "stance": "supports",
+      "source_tier": "tier1_press",
+      "source_perspective": "financial_press",
+      "resolved_url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "retrieved_at": "2026-12-27T07:42:35+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C5",
+      "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "quote": "SAP Analytics Cloud and SAP Integrated Business Planning will continue to be core parts of SAP’s enterprise planning solutions.",
+      "origin": "SAP SE press release",
+      "stance": "supports",
+      "source_tier": "primary",
+      "source_perspective": "sap_official",
+      "resolved_url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "retrieved_at": "2026-12-27T07:42:35+00:00",
+      "quote_verified": true
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "verdict": "supported",
+      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "supported",
+      "notes": "2 independent origin(s); corroborated"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "supported",
+      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "supported",
+      "notes": "2 independent origin(s); corroborated"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "supported",
+      "notes": "1 independent origin(s); single-source developing report; qualify attribution and confidence"
+    }
+  ],
+  "summary": "combined ledger",
+  "narrative_assessment": {
+    "source_perspectives": [],
+    "official_positions": [],
+    "competing_interpretations": [],
+    "independently_verified_facts": [],
+    "disputed_claims": [],
+    "propaganda_or_messaging_indicators": []
+  }
+}

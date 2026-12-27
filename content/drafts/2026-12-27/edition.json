@@ -1,0 +1,224 @@
+{
+  "edition_date": "2026-12-27",
+  "edition_id": "2026-12-27",
+  "issue_no": 6,
+  "run_id": "20261227-074136",
+  "title": "Pigment Is Not Yet a Mandate to Replace SAP Planning",
+  "description": "SAP’s intended acquisition signals a planning direction, but customers need product-level commitments before replacing SAP Analytics Cloud or Integrated Business Planning.",
+  "lead_id": "E4",
+  "stories": [
+    {
+      "rank": 1,
+      "candidate_id": "E4",
+      "headline": "SAP enters exclusive talks to acquire planning platform Pigment",
+      "summary": "SAP and Pigment have entered exclusive discussions for SAP to acquire the AI-native enterprise planning platform; closing is expected in the first half of 2027, subject to consultation and approvals, and terms were not disclosed. SAP intends Pigment to become its planning platform of choice after completion, while keeping SAP Analytics Cloud and SAP Integrated Business Planning as core offerings.",
+      "why_it_matters": "SAP planning roadmaps should account for a potential Pigment integration while retaining existing SAP planning tools.",
+      "confidence": "developing",
+      "score": 65.0,
+      "sources": [
+        {
+          "origin": "PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html",
+          "tier": "vendor",
+          "perspective": "unclassified"
+        }
+      ],
+      "section": "ecosystem",
+      "vendor_only": true,
+      "also_reported": [
+        {
+          "origin": "quantisnow.com",
+          "url": "",
+          "tier": "unknown",
+          "perspective": "unclassified"
+        },
+        {
+          "origin": "marketscreener.com",
+          "url": "",
+          "tier": "unknown",
+          "perspective": "unclassified"
+        },
+        {
+          "origin": "businessexplainer.co.za",
+          "url": "",
+          "tier": "unknown",
+          "perspective": "unclassified"
+        },
+        {
+          "origin": "Forbes",
+          "url": "",
+          "tier": "unknown",
+          "perspective": "unclassified"
+        }
+      ],
+      "checked_claims": 5,
+      "authenticity": "read from PR Newswire; 5 claims matched word for word; also carried by 4 other outlet(s); vendor source only"
+    },
+    {
+      "rank": 2,
+      "candidate_id": "E61",
+      "headline": "SAP’s free Joule Studio runtime offer ends after December 2026",
+      "summary": "Free access to SAP’s managed Joule Studio runtime for customer-built agents ends after December 2026 for select customers, SAP said at TechEd; build and test tools remain free within fair-use limits. In 2026, SAP-delivered agents cost 0.02 AI Units—SAP’s usage currency—per action; an expert service offers usage forecasting for customers that have activated its new Joule assistants and agents.",
+      "why_it_matters": "SAP teams should separate agent development from operating costs in their budgets and forecast usage with finance.",
+      "confidence": "developing",
+      "score": 85.0,
+      "sources": [
+        {
+          "origin": "ERP Today",
+          "url": "https://erp.today/sap-free-joule-studio-runtime-ends-december-ai-units/",
+          "tier": "trade_press",
+          "perspective": "unclassified"
+        }
+      ],
+      "section": "commercials",
+      "vendor_only": false,
+      "also_reported": [],
+      "checked_claims": 4,
+      "authenticity": "read from ERP Today; 4 claims matched word for word"
+    },
+    {
+      "rank": 3,
+      "candidate_id": "E129",
+      "headline": "SAP completes TechWolf acquisition, expects TechWolf to become an intelligent core of the SuccessFactors portfolio",
+      "summary": "SAP has completed its acquisition of TechWolf, an AI work intelligence platform provider, and expects it to become a core part of the SuccessFactors HR portfolio. The company plans to use TechWolf’s context graph—a way to connect information about work and skills—to ground AI agent queries, and says this will lower workforce-agent deployment costs through more efficient token use.",
+      "why_it_matters": "SAP HR teams should factor the planned TechWolf integration into their AI roadmap, while treating the projected deployment-cost savings as an expectation rather than a budget commitment.",
+      "confidence": "developing",
+      "score": 55.0,
+      "sources": [
+        {
+          "origin": "SAP",
+          "url": "https://news.sap.com/2026/11/sap-completes-acquisition-of-techwolf/",
+          "tier": "primary",
+          "perspective": "unclassified"
+        }
+      ],
+      "section": "ecosystem",
+      "vendor_only": false,
+      "also_reported": [
+        {
+          "origin": "leadersleague.com",
+          "url": "",
+          "tier": "unknown",
+          "perspective": "unclassified"
+        }
+      ],
+      "checked_claims": 4,
+      "authenticity": "read from SAP; 4 claims matched word for word; also carried by 1 other outlet(s)"
+    }
+  ],
+  "take": {
+    "format": "contrarian",
+    "title": "Pigment Is Not Yet a Mandate to Replace SAP Planning",
+    "dek": "SAP’s intended acquisition signals a planning direction, but customers need product-level commitments before replacing SAP Analytics Cloud or Integrated Business Planning.",
+    "sections": [
+      {
+        "heading": "Direction is not a replacement decision",
+        "body": "Do not replace SAP Analytics Cloud or Integrated Business Planning because of the Pigment announcement.\n\nThe conventional reading is understandable: SAP says it intends Pigment to become its enterprise planning platform of choice after the transaction is completed. [C4] SAP also says the acquisition is designed to connect planning across finance, supply chain, HR, spend and sales, as well as financial consolidation, on one AI-native platform integrated into SAP Autonomous Suite and SAP Business AI Platform. [C3]\n\nThat is a direction worth taking seriously. It is not yet a migration instruction.\n\nSAP also says SAP Analytics Cloud and SAP Integrated Business Planning will continue to be core parts of its enterprise planning solutions. [C5] The company has given customers a direction for Pigment and a continuing role for the two existing products. My reading is that neither statement, on its own, tells an architect which planning processes should move, when they should move, or what the transition would cost.\n\nThere is also a transaction to complete. SAP says the plan is subject to consultation with Pigment’s works council and customary closing conditions, including regulatory approvals; under those conditions, closing can be expected in the first half of 2027. [C2] I would not turn an intended acquisition into an approved replacement programme."
+      },
+      {
+        "heading": "Follow the planning process, not the platform label",
+        "body": "A platform decision becomes real at the level of a planning process. For each candidate, I would ask: where does the plan get its data, who changes it, who approves it, and where does the result go? Then I would map the dependencies around that process: interfaces, calculations, permissions, reconciliation and operational ownership.\n\nThose questions matter because a replacement is more than a new planning screen. If a team changes where a forecast is calculated, it also needs to decide how that forecast is checked against the numbers used elsewhere. If an interface moves, someone must own its failures and reconciliation. If a planning model is rebuilt, the business needs to validate the output before relying on it.\n\nWaiting has a cost too. If a planning process needs to change now, I would evaluate Pigment alongside other options rather than postpone the decision until a complete migration path appears. A workload-specific change could be justified where its benefits, integration needs, validation and commercial terms stand up on their own—even without a broader replacement roadmap.\n\nThis is where I would push both SAP and implementation partners for specificity. Show the process that moves, the capability it needs, the integration pattern, the validation approach and the contract implications. An SI’s presentation that labels an entire planning landscape ‘future Pigment’ is not enough. Equally, a comforting statement that existing products remain core is not a substitute for a roadmap."
+      },
+      {
+        "heading": "The evidence that would change my mind",
+        "body": "I would change my judgement for a particular workload if SAP published a clear product roadmap and migration path showing that Pigment will meet that workload’s requirements, with credible timelines, support commitments, integration details and commercial terms. I would then want to see the proposed process validated against the existing model and its downstream dependencies.\n\nThat would still be a workload-by-workload decision, not an instruction to replace both products everywhere. A strong case for one planning process does not establish one for another.\n\nUntil then, my position is to protect the options: document the planning dependencies, challenge new long-term commitments for workloads under review, and keep any proposed replacement separate from the acquisition announcement. The right architecture decision should survive a closer look at the process, not depend on a platform-of-choice headline."
+      }
+    ],
+    "watch": [
+      "The planned transaction’s consultation, regulatory approvals and closing, which SAP says can be expected in the first half of 2027 under the stated conditions. [C2]",
+      "A product roadmap defining the respective roles of Pigment, SAP Analytics Cloud and SAP Integrated Business Planning.",
+      "Published migration paths, support commitments and commercial terms for specific planning workloads."
+    ],
+    "social_post": "Pigment may signal SAP’s planning direction. It is not yet a mandate to replace SAC or IBP. The decision belongs at the workload level.",
+    "seo_description": "Why SAP’s intended Pigment acquisition is not yet a mandate to replace SAP Analytics Cloud or Integrated Business Planning.",
+    "slug": "sap-pigment-not-yet-sac-ibp-replacement"
+  },
+  "take_ids": [
+    "E4"
+  ],
+  "take_from_notes": false,
+  "intro": "SAP plans to make Pigment its planning platform of choice while keeping SAP Analytics Cloud and Integrated Business Planning core offerings.",
+  "linkedin": {
+    "share_post": "A planning direction is not a migration instruction.\n\nSAP intends Pigment to become its enterprise planning platform of choice after the transaction closes. It also says SAP Analytics Cloud and Integrated Business Planning will remain core offerings. For SAP leaders, neither statement settles which planning processes should move, when, or at what cost.\n\nI would evaluate each workload on its own: the data it needs, the calculations it supports, the interfaces around it and the validation required before the business relies on a new model. Ask for a roadmap and commercial terms before approving a replacement programme.\n\nAlso in this issue: the Joule Studio runtime offer ends and SAP completes the TechWolf acquisition.",
+    "story_post": "A new planning platform can change much more than the planning screen.\n\nAs an enterprise architect, I’ve learned to look beyond the product name and follow the dependencies. That matters just as much in planning as it does in integration.\n\nA forecast gets its data from somewhere. Someone changes and approves it. Other teams use the result. Interfaces move the numbers, and someone needs to reconcile them when they don’t match.\n\nThat is why I don’t see SAP’s intended Pigment acquisition as a reason, by itself, to replace SAP Analytics Cloud or Integrated Business Planning. SAP has signalled a direction for Pigment while saying both existing products remain core. The transaction is still subject to consultation and closing conditions.\n\nMy practical takeaway: pick one planning process and map it end to end before discussing a platform move. Include its data sources, calculations, approvals, downstream consumers and failure ownership. Then ask SAP and implementation partners to show how the proposed solution handles each one, alongside the support and commercial terms.\n\nIf a process needs to change now, evaluate the available options on their merits. Waiting for a complete roadmap is also a decision, and it can have a cost.\n\nThe full Take is in this week’s newsletter.",
+    "story_needs_input": false,
+    "carousel_caption": "The 2027 maintenance dates deserve a place in the planning conversation.\n\nThis week’s carousel brings together the Deadline Radar and five things for SAP leaders to keep in view, from the intended Pigment acquisition to the end of the no-cost Joule Studio runtime offer.\n\nSave it for your planning conversations.",
+    "carousel_title": "SAP Deadlines and Five Things to Watch"
+  },
+  "deadlines_new": [
+    {
+      "item": "No-cost Joule Studio runtime access ends",
+      "product": "SAP Joule Studio runtime",
+      "date": "2026-12",
+      "kind": "licensing_window",
+      "source": "https://erp.today/sap-free-joule-studio-runtime-ends-december-ai-units/",
+      "status": "new"
+    }
+  ],
+  "quality": {
+    "verdict": "pass",
+    "checks": [
+      {
+        "name": "citations_reference_real_claims",
+        "passed": true,
+        "severity": "block",
+        "detail": "unknown claim ids: []"
+      },
+      {
+        "name": "cites_evidence",
+        "passed": true,
+        "severity": "block",
+        "detail": "the piece cites no verified claim"
+      },
+      {
+        "name": "no_banned_terms",
+        "passed": true,
+        "severity": "block",
+        "detail": "contains banned term(s): []"
+      },
+      {
+        "name": "word_count_in_range",
+        "passed": true,
+        "severity": "info",
+        "detail": "579 words (aim 400-650)"
+      },
+      {
+        "name": "has_sections",
+        "passed": true,
+        "severity": "info",
+        "detail": "3 sections"
+      },
+      {
+        "name": "headings_are_specific",
+        "passed": true,
+        "severity": "info",
+        "detail": "stock headings: []"
+      },
+      {
+        "name": "no_generic_phrases",
+        "passed": true,
+        "severity": "info",
+        "detail": "found: []"
+      },
+      {
+        "name": "no_dated_forecasts",
+        "passed": true,
+        "severity": "info",
+        "detail": "contains odds or 'check me on' language"
+      },
+      {
+        "name": "title_length",
+        "passed": true,
+        "severity": "info",
+        "detail": "10 words"
+      }
+    ],
+    "issues": [],
+    "feedback": ""
+  },
+  "warnings": [
+    "FACT CHECK fixed (unsupported) in story.E129.headline: 'plans SuccessFactors integration' -> 'expects TechWolf to become an intelligent core of the SuccessFactors portfolio' (SAP’s quote [C2] says TechWolf is expected to become an intelligent core of the SuccessFactors portfolio; it does not say SAP plans an integration.)",
+    "thin issue: only 3 items could be read and checked"
+  ],
+  "status": "draft"
+}

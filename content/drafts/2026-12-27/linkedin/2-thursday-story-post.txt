@@ -1,0 +1,17 @@
+A new planning platform can change much more than the planning screen.
+
+As an enterprise architect, I’ve learned to look beyond the product name and follow the dependencies. That matters just as much in planning as it does in integration.
+
+A forecast gets its data from somewhere. Someone changes and approves it. Other teams use the result. Interfaces move the numbers, and someone needs to reconcile them when they don’t match.
+
+That is why I don’t see SAP’s intended Pigment acquisition as a reason, by itself, to replace SAP Analytics Cloud or Integrated Business Planning. SAP has signalled a direction for Pigment while saying both existing products remain core. The transaction is still subject to consultation and closing conditions.
+
+My practical takeaway: pick one planning process and map it end to end before discussing a platform move. Include its data sources, calculations, approvals, downstream consumers and failure ownership. Then ask SAP and implementation partners to show how the proposed solution handles each one, alongside the support and commercial terms.
+
+If a process needs to change now, evaluate the available options on their merits. Waiting for a complete roadmap is also a decision, and it can have a cost.
+
+The full Take is in this week’s newsletter.
+
+This week's full Take is in the newsletter: https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7527322632673988608
+
+#SAP #EnterpriseArchitecture #SAPEcosystem

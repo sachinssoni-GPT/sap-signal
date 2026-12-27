@@ -1,0 +1,110 @@
+{
+  "candidate_id": "E61",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "SAP said select customers can run agents they build on the SAP-managed Joule Studio runtime at no cost through December 2026.",
+      "central": true,
+      "claim_type": "general"
+    },
+    {
+      "id": "C2",
+      "text": "Joule Studio build and test tools remain free within fair-use limits.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C3",
+      "text": "In 2026, SAP-delivered agents cost 0.02 AI Units per action.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C4",
+      "text": "SAP experts offer an AI Unit forecasting service to customers that have activated its new Joule assistants and agents.",
+      "central": false,
+      "claim_type": "general"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "C1",
+      "url": "https://erp.today/sap-free-joule-studio-runtime-ends-december-ai-units/",
+      "quote": "Agents that customers build themselves run on the SAP-managed Joule Studio runtime at no cost through December 2026 for select customers, SAP said at TechEd.",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/sap-free-joule-studio-runtime-ends-december-ai-units/",
+      "retrieved_at": "2026-12-27T07:41:51+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C2",
+      "url": "https://erp.today/sap-free-joule-studio-runtime-ends-december-ai-units/",
+      "quote": "Build and test tools stay free within fair-use limits.",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/sap-free-joule-studio-runtime-ends-december-ai-units/",
+      "retrieved_at": "2026-12-27T07:41:51+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C3",
+      "url": "https://erp.today/sap-free-joule-studio-runtime-ends-december-ai-units/",
+      "quote": "In 2026, SAP-delivered agents cost 0.02 AI Units per action.",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/sap-free-joule-studio-runtime-ends-december-ai-units/",
+      "retrieved_at": "2026-12-27T07:41:51+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C4",
+      "url": "https://erp.today/sap-free-joule-studio-runtime-ends-december-ai-units/",
+      "quote": "A second service is for customers that have already activated SAP’s new Joule assistants and agents. Experts forecast AI Unit use, identify its drivers, and recommend alerts and monitoring.",
+      "origin": "erp.today",
+      "stance": "supports",
+      "source_tier": "trade_press",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://erp.today/sap-free-joule-studio-runtime-ends-december-ai-units/",
+      "retrieved_at": "2026-12-27T07:41:51+00:00",
+      "quote_verified": true
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    }
+  ],
+  "summary": "Read at erp.today; 4 claim(s) matched verbatim.",
+  "narrative_assessment": {
+    "source_perspectives": [],
+    "official_positions": [],
+    "competing_interpretations": [],
+    "independently_verified_facts": [],
+    "disputed_claims": [],
+    "propaganda_or_messaging_indicators": []
+  }
+}

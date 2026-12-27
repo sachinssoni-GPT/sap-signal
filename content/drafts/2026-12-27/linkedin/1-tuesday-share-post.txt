@@ -1,0 +1,9 @@
+A planning direction is not a migration instruction.
+
+SAP intends Pigment to become its enterprise planning platform of choice after the transaction closes. It also says SAP Analytics Cloud and Integrated Business Planning will remain core offerings. For SAP leaders, neither statement settles which planning processes should move, when, or at what cost.
+
+I would evaluate each workload on its own: the data it needs, the calculations it supports, the interfaces around it and the validation required before the business relies on a new model. Ask for a roadmap and commercial terms before approving a replacement programme.
+
+Also in this issue: the Joule Studio runtime offer ends and SAP completes the TechWolf acquisition.
+
+#SAP #EnterpriseArchitecture #SAPEcosystem

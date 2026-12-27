@@ -1,0 +1,110 @@
+{
+  "candidate_id": "E129",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "SAP announced that it has completed its acquisition of TechWolf, an AI work intelligence platform provider.",
+      "central": true,
+      "claim_type": "general"
+    },
+    {
+      "id": "C2",
+      "text": "SAP expects TechWolf to become a core part of its SuccessFactors portfolio.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C3",
+      "text": "SAP plans to use TechWolf’s context graph as a grounding layer for agent queries about work, skills planning and talent management.",
+      "central": false,
+      "claim_type": "general"
+    },
+    {
+      "id": "C4",
+      "text": "SAP says this will make token usage more efficient and lower the cost of deploying workforce agents.",
+      "central": false,
+      "claim_type": "general"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "C1",
+      "url": "https://news.sap.com/2026/11/sap-completes-acquisition-of-techwolf/",
+      "quote": "SAP SE (NYSE: SAP) today announced it has completed the acquisition of TechWolf, provider of a leading AI work intelligence platform.",
+      "origin": "sap.com",
+      "stance": "supports",
+      "source_tier": "primary",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://news.sap.com/2026/11/sap-completes-acquisition-of-techwolf/",
+      "retrieved_at": "2026-12-27T07:41:54+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C2",
+      "url": "https://news.sap.com/2026/11/sap-completes-acquisition-of-techwolf/",
+      "quote": "TechWolf is expected to become an intelligent core of the SAP SuccessFactors portfolio, supporting the company’s talent and work intelligence strategy.",
+      "origin": "sap.com",
+      "stance": "supports",
+      "source_tier": "primary",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://news.sap.com/2026/11/sap-completes-acquisition-of-techwolf/",
+      "retrieved_at": "2026-12-27T07:41:54+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C3",
+      "url": "https://news.sap.com/2026/11/sap-completes-acquisition-of-techwolf/",
+      "quote": "TechWolf’s proprietary context graph will become SAP’s grounding layer for agent queries regarding work and skills planning and talent management.",
+      "origin": "sap.com",
+      "stance": "supports",
+      "source_tier": "primary",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://news.sap.com/2026/11/sap-completes-acquisition-of-techwolf/",
+      "retrieved_at": "2026-12-27T07:41:54+00:00",
+      "quote_verified": true
+    },
+    {
+      "claim_id": "C4",
+      "url": "https://news.sap.com/2026/11/sap-completes-acquisition-of-techwolf/",
+      "quote": "This will make token usage more efficient, lowering the cost of deploying workforce agents and supporting Joule intelligence in AI-driven HR scenarios.",
+      "origin": "sap.com",
+      "stance": "supports",
+      "source_tier": "primary",
+      "source_perspective": "unclassified",
+      "resolved_url": "https://news.sap.com/2026/11/sap-completes-acquisition-of-techwolf/",
+      "retrieved_at": "2026-12-27T07:41:54+00:00",
+      "quote_verified": true
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "supported",
+      "notes": "quote found on the page read"
+    }
+  ],
+  "summary": "Read at sap.com; 4 claim(s) matched verbatim.",
+  "narrative_assessment": {
+    "source_perspectives": [],
+    "official_positions": [],
+    "competing_interpretations": [],
+    "independently_verified_facts": [],
+    "disputed_claims": [],
+    "propaganda_or_messaging_indicators": []
+  }
+}
