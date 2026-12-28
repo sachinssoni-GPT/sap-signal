@@ -54,3 +54,9 @@ rows:
     kind: end_of_mainstream_maintenance
     source: https://www.computerweekly.com/podcast/SAP-ECC-6-support-A-Computer-Weekly-Downtime-Upload-podcast
     status: new
+  - item: No-cost Joule Studio runtime access ends
+    product: SAP Joule Studio runtime
+    date: 2026-12
+    kind: licensing_window
+    source: https://erp.today/sap-free-joule-studio-runtime-ends-december-ai-units/
+    status: new
